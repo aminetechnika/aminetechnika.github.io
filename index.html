@@ -602,7 +602,7 @@ if('IntersectionObserver' in window){
       }
     });
   },{rootMargin:'-40% 0px -55% 0px'});
-  secs.forEach(function(s){spy.observe(s);});
+  secs.forEach(function(s){if(s){spy.observe(s);}});
 }
 /* message helper */
 var svcSelect=document.getElementById('svcSelect'),probText=document.getElementById('probText'),
