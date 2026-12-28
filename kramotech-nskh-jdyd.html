@@ -1,0 +1,843 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="navy">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="theme-color" content="#050d18" />
+<meta property="og:title" content="KramoTECH — AMINE TECHNIKA" />
+<meta property="og:description" content="صيانة الحواسيب، الشبكات والواي فاي، الطابعات، الدعم عن بُعد، أداة K.TECH-PC المجانية وشروحات تقنية مبسطة بالعربية." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://kramoamine.github.io/kramotech/" />
+<meta name="twitter:card" content="summary" />
+<meta name="description" content="KramoTECH — AMINE TECHNIKA. صيانة الحواسيب، الشبكات والواي فاي، الطابعات، الدعم عن بُعد، أداة K.TECH-PC المجانية وشروحات تقنية مبسطة بالعربية." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050d18'/%3E%3Cpath d='M18 14v36M46 14L26 32l20 18' stroke='%2322d3ee' stroke-width='6' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Ccircle cx='46' cy='14' r='5' fill='%233b82f6'/%3E%3Ccircle cx='46' cy='50' r='5' fill='%233b82f6'/%3E%3Ccircle cx='26' cy='32' r='4' fill='%23eef6fd'/%3E%3C/svg%3E" />
+<title>KramoTECH — AMINE TECHNIKA | صيانة ودعم تقني</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#050d18; --panel:#0a1a2e; --panel2:#0d2138;
+  --line:rgba(56,189,248,.16); --line2:rgba(56,189,248,.36);
+  --ink:#eef6fd; --muted:#a9bfd4; --faint:#8199b0;
+  --accent:#22d3ee; --accent2:#3b82f6; --on-accent:#03202e;
+  --soft:rgba(34,211,238,.08); --soft2:rgba(34,211,238,.14);
+  --header:rgba(5,13,24,.88); --inner:rgba(5,13,24,.45);
+  --glow1:rgba(34,211,238,.13); --glow2:rgba(59,130,246,.10);
+  --shadow:0 30px 70px rgba(0,0,0,.45);
+  --grad:linear-gradient(92deg,var(--accent),var(--accent2));
+  --radius:20px; --wrap:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+body{margin:0;color:var(--ink);font-family:"IBM Plex Sans Arabic",system-ui,"Segoe UI",sans-serif;line-height:1.75;overflow-x:hidden;
+  background:radial-gradient(900px 560px at 12% -80px,var(--glow1),transparent 62%),radial-gradient(760px 520px at 105% 420px,var(--glow2),transparent 60%),var(--bg);
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  transition:background-color .35s,color .35s}
+a{color:inherit}
+.latin{font-family:"Manrope","IBM Plex Sans Arabic",sans-serif}
+.mono{font-family:"JetBrains Mono",monospace}
+.wrap{width:min(var(--wrap),100% - 40px);margin-inline:auto}
+header.site{position:sticky;top:0;z-index:50;background:var(--header);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;gap:1.2rem;padding:.75rem 0}
+.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;min-height:44px;flex:none}
+.mark{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;color:var(--on-accent);background:var(--grad);box-shadow:0 0 0 2px var(--line2)}
+.mark svg{width:23px;height:23px}
+.brand .name{font-family:"Manrope",sans-serif;font-weight:800;font-size:1.08rem;line-height:1.25;direction:ltr;text-align:left}
+.brand .name em{font-style:normal;color:var(--accent)}
+.brand .sub{display:block;font-family:"Manrope",sans-serif;font-size:.66rem;font-weight:700;letter-spacing:.18em;color:var(--faint)}
+nav.main{margin-inline-start:auto;display:flex;gap:.15rem;flex-wrap:wrap;justify-content:flex-end}
+nav.main a{text-decoration:none;color:var(--muted);font-weight:600;font-size:.98rem;padding:.55rem .75rem;border-radius:10px;min-height:44px;display:inline-flex;align-items:center;transition:color .18s,background .18s}
+nav.main a:hover,nav.main a.active{color:var(--ink);background:var(--soft)}
+.menu-btn{display:none;margin-inline-start:auto;width:46px;height:46px;border-radius:12px;background:var(--soft);border:1px solid var(--line2);color:var(--ink);cursor:pointer;place-items:center}
+.menu-btn svg{width:22px;height:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:52px;padding:.75rem 1.55rem;border-radius:13px;font-family:inherit;font-size:1.02rem;font-weight:700;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .16s,box-shadow .16s,background .16s,border-color .16s}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--grad);color:var(--on-accent);box-shadow:0 12px 28px var(--soft2)}
+.btn-primary:hover{box-shadow:0 16px 34px var(--soft2)}
+.btn-ghost{background:var(--soft);border-color:var(--line2);color:var(--ink)}
+.btn-ghost:hover{background:var(--soft2)}
+.btn svg{width:19px;height:19px;flex:none}
+/* hero */
+.hero{padding:4.6rem 0 5rem}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:3.4rem;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:.55rem;border:1px solid var(--line2);background:var(--soft);color:var(--accent);border-radius:999px;padding:.35rem 1.05rem;font-weight:700;font-size:.92rem;margin-bottom:1.5rem}
+.badge .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--soft2)}
+h1{margin:0 0 1.1rem;font-size:clamp(2.5rem,5.6vw,4.1rem);line-height:1.35;font-weight:700}
+h1 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-sub{color:var(--muted);font-size:1.12rem;margin:0 0 2rem;max-width:36rem}
+.hero-sub strong{color:var(--ink)}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:.85rem;margin-bottom:1.7rem}
+.hero-meta{display:flex;flex-wrap:wrap;gap:.5rem 1.6rem;color:var(--muted);font-size:.97rem;font-weight:600}
+.hero-meta span{display:inline-flex;align-items:center;gap:.45rem}
+.hero-meta svg{width:17px;height:17px;color:var(--accent);flex:none}
+.side-card{background:linear-gradient(165deg,var(--panel2),var(--panel));border:1px solid var(--line2);border-radius:26px;padding:1.6rem 2rem 1.9rem;text-align:center;box-shadow:var(--shadow)}
+/* rotating network world: node globe + server at its heart */
+.net-world{position:relative;width:min(352px,100%);aspect-ratio:1/1;margin:0 auto .4rem;direction:ltr}
+.net-world canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.server-rack{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:96px;padding:8px;border-radius:14px;
+  background:linear-gradient(165deg,var(--panel2),var(--panel));border:1px solid var(--line2);
+  box-shadow:0 0 0 6px var(--soft),0 18px 38px rgba(0,0,0,.35),0 0 34px var(--soft2);display:grid;gap:6px}
+.server-rack .unit{height:19px;border-radius:6px;background:var(--inner);border:1px solid var(--line);display:flex;align-items:center;gap:5px;padding:0 8px}
+.server-rack .slot{flex:1;height:3px;border-radius:2px;background:var(--line2)}
+.server-rack .led{width:7px;height:7px;border-radius:50%;flex:none;background:var(--accent);box-shadow:0 0 8px var(--accent);animation:ledBlink 1.6s ease-in-out infinite}
+.server-rack .led.b{background:var(--accent2);box-shadow:0 0 8px var(--accent2);animation-delay:.55s}
+.server-rack .unit:nth-child(2) .led{animation-delay:.9s}
+.server-rack .unit:nth-child(3) .led{animation-delay:.3s}
+.server-rack .unit:nth-child(3) .led.b{animation-delay:1.2s}
+@keyframes ledBlink{0%,100%{opacity:1}50%{opacity:.25}}
+.net-caption{color:var(--accent);font-weight:700;font-size:.98rem;margin:0 0 .9rem}
+.side-card .pname{font-family:"Manrope",sans-serif;font-size:1.35rem;font-weight:800;letter-spacing:.06em;margin:0;direction:ltr}
+.side-card .slogan{color:var(--accent);font-weight:700;font-size:1.08rem;margin:.35rem 0 0}
+.side-rows{margin-top:1.4rem;padding-top:1.3rem;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:.85rem .7rem;text-align:start}
+.side-rows div{display:flex;align-items:center;gap:.65rem;color:var(--muted);font-weight:600;font-size:.94rem;line-height:1.45}
+.side-rows .ic{width:38px;height:38px;border-radius:11px}
+.ic{width:42px;height:42px;border-radius:12px;flex:none;display:grid;place-items:center;background:var(--soft);border:1px solid var(--line);color:var(--accent)}
+.ic svg{width:21px;height:21px}
+/* sections */
+section{padding:4.6rem 0;border-top:1px solid var(--line)}
+.kicker{color:var(--accent);font-weight:700;font-size:.92rem;margin:0 0 .7rem}
+h2{margin:0 0 .8rem;font-size:clamp(1.9rem,3.8vw,2.7rem);line-height:1.45;font-weight:700}
+.sec-sub{color:var(--muted);font-size:1.06rem;margin:0 0 2.6rem;max-width:46rem}
+.card{background:linear-gradient(170deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:var(--radius);padding:1.7rem 1.6rem;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--line2);transform:translateY(-3px)}
+.card h3{margin:.9rem 0 .45rem;font-size:1.24rem;line-height:1.6}
+.card p{margin:0;color:var(--muted);font-size:.99rem}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1.1rem}
+.tags span{font-size:.84rem;font-weight:600;color:var(--accent);border:1px solid var(--line2);background:var(--soft);padding:.22rem .8rem;border-radius:999px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+/* services */
+.svc{position:relative;overflow:hidden;display:flex;flex-direction:column}
+.svc .num{position:absolute;top:.5rem;inset-inline-end:1.2rem;font-family:"Manrope",sans-serif;font-size:3.2rem;font-weight:800;color:var(--soft2);line-height:1}
+.svc .spacer{flex:1}
+.svc .ask{display:inline-flex;align-items:center;gap:.45rem;color:var(--accent);font-weight:700;text-decoration:none;min-height:44px;margin-top:.8rem;background:none;border:none;font-family:inherit;font-size:1rem;cursor:pointer;padding:0;align-self:flex-start}
+.svc .ask svg{width:17px;height:17px;transition:transform .18s}
+.svc .ask:hover svg{transform:translateX(-4px)}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.step .step-num{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-family:"Manrope",sans-serif;font-size:1.35rem;font-weight:800;color:var(--on-accent);background:var(--grad)}
+/* tool */
+.tool-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center}
+.ver{display:inline-block;font-family:"JetBrains Mono",monospace;font-size:.82rem;font-weight:700;color:var(--accent);border:1px solid var(--line2);background:var(--soft);border-radius:999px;padding:.2rem .8rem;vertical-align:middle;margin-inline-start:.5rem}
+.tool-points{list-style:none;margin:1.5rem 0 2rem;padding:0;display:grid;gap:.95rem}
+.tool-points li{display:flex;gap:.8rem;align-items:flex-start;color:var(--muted)}
+.tool-points strong{color:var(--ink);display:block}
+.chk{width:28px;height:28px;border-radius:9px;flex:none;display:grid;place-items:center;background:var(--soft2);color:var(--accent);margin-top:.3rem}
+.chk svg{width:16px;height:16px}
+.app-window{border:1px solid var(--line2);border-radius:22px;overflow:hidden;background:linear-gradient(170deg,var(--panel2),var(--panel));box-shadow:var(--shadow)}
+.app-bar{display:flex;align-items:center;gap:.5rem;padding:.85rem 1.2rem;border-bottom:1px solid var(--line);background:var(--inner)}
+.app-bar .dot{width:12px;height:12px;border-radius:50%;background:var(--line2)}
+.app-bar .dot:first-child{background:var(--accent)}
+.app-bar .t{font-family:"JetBrains Mono",monospace;font-weight:700;margin-inline-start:.6rem;direction:ltr}
+.app-body{padding:1.5rem 1.4rem 1.7rem}
+.app-head{display:flex;align-items:center;gap:1rem;margin-bottom:1.3rem}
+.big-ic{width:62px;height:62px;border-radius:18px;flex:none;display:grid;place-items:center;background:var(--grad);color:var(--on-accent)}
+.big-ic svg{width:33px;height:33px}
+.app-head .tname{font-family:"JetBrains Mono",monospace;font-weight:700;font-size:1.3rem;direction:ltr;text-align:left}
+.app-head .ttag{color:var(--muted);font-size:.92rem}
+.diag-rows{display:grid;gap:.6rem}
+.diag-rows div{display:flex;align-items:center;gap:.75rem;background:var(--inner);border:1px solid var(--line);border-radius:13px;padding:.7rem 1rem;color:var(--muted);font-weight:600}
+.diag-rows .ok{margin-inline-start:auto;color:var(--accent);display:grid;place-items:center}
+.diag-rows .ok svg{width:18px;height:18px}
+.app-body .tags{justify-content:flex-start}
+/* guides */
+.guide{display:flex;gap:1rem;align-items:flex-start;text-decoration:none}
+.guide .mono{width:52px;height:52px;border-radius:15px;flex:none;display:grid;place-items:center;font-weight:700;font-size:1.05rem;background:var(--soft);border:1px solid var(--line);color:var(--accent);direction:ltr}
+.guide h3{margin:0}
+.guide .go{color:var(--accent);font-weight:700;font-size:.92rem;display:inline-flex;align-items:center;gap:.35rem;margin-top:.5rem}
+.guide .go svg{width:15px;height:15px}
+/* about */
+.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:1.2rem;align-items:stretch}
+.about-main p{color:var(--muted);margin:0 0 1rem}
+.about-main strong{color:var(--ink)}
+.quote-card{display:flex;flex-direction:column;justify-content:center;text-align:center;background:linear-gradient(165deg,var(--panel2),var(--panel))}
+.quote-card .q{font-size:clamp(1.6rem,3vw,2.1rem);font-weight:700;line-height:1.7;margin:0}
+.quote-card .q .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.quote-card .who{color:var(--faint);font-weight:600;margin:1rem 0 0;font-family:"Manrope",sans-serif;letter-spacing:.14em;font-size:.8rem;direction:ltr}
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:1.2rem;align-items:start}
+.contact-links{display:grid;gap:.85rem}
+.clink{display:flex;align-items:center;gap:1rem;text-decoration:none;background:linear-gradient(170deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:16px;padding:.95rem 1.15rem;min-height:74px;transition:border-color .2s,transform .2s}
+a.clink:hover{border-color:var(--line2);transform:translateY(-2px)}
+.clink .lbl{display:block;color:var(--faint);font-size:.85rem;font-weight:600}
+.clink .val{font-weight:700}
+.clink .val.latin{direction:ltr;unicode-bidi:embed}
+.clink .arr{margin-inline-start:auto;color:var(--faint);flex:none;display:grid;place-items:center}
+.clink .arr svg{width:19px;height:19px}
+.clink.soon{opacity:.75;border-style:dashed}
+.soon-pill{margin-inline-start:auto;flex:none;font-size:.8rem;font-weight:700;color:var(--accent);border:1px solid var(--line2);background:var(--soft);border-radius:999px;padding:.2rem .85rem}
+.helper h3{margin:0 0 .5rem;font-size:1.3rem}
+.helper .intro{color:var(--muted);margin:0 0 1.3rem;font-size:.98rem}
+.field{margin-bottom:1rem}
+.field label{display:block;font-weight:700;margin-bottom:.45rem}
+.field select,.field textarea,.field input{width:100%;font-family:inherit;font-size:1rem;color:var(--ink);background:var(--inner);border:1px solid var(--line2);border-radius:12px;padding:.75rem 1rem;min-height:50px}
+.field textarea{min-height:96px;resize:vertical}
+.field select:focus,.field textarea:focus,.field input:focus{outline:2px solid var(--accent);outline-offset:1px}
+.helper-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.helper-actions .btn{flex:1 1 160px}
+.msg-out{display:none;margin-top:1.2rem;background:var(--inner);border:1px dashed var(--line2);border-radius:14px;padding:1rem 1.15rem;white-space:pre-wrap;color:var(--ink);font-size:.99rem}
+.msg-out.show{display:block}
+.copy-note{color:var(--accent);font-weight:700;font-size:.92rem;margin:.7rem 0 0;min-height:1.4em}
+footer.site{border-top:1px solid var(--line);padding:2.4rem 0 2.8rem}
+.footer-in{display:flex;flex-wrap:wrap;gap:1rem 2rem;justify-content:space-between;align-items:flex-start}
+.footer-in .fname{font-family:"Manrope",sans-serif;font-weight:800;direction:ltr;text-align:left}
+.footer-in .fname em{font-style:normal;color:var(--accent)}
+.footer-in .fslogan{color:var(--muted);font-weight:600}
+.footer-in .copy{color:var(--faint);font-size:.92rem}
+.js .reveal{transform:translateY(14px);transition:transform .55s ease}
+.js .reveal.in{transform:none}
+@media (max-width:1080px){
+  nav.main{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:.1rem;padding:.7rem 1.1rem 1rem;background:var(--header);border-bottom:1px solid var(--line2)}
+  nav.main.open{display:flex}
+  nav.main a{padding:.7rem .8rem;font-size:1.05rem}
+  .menu-btn{display:grid}
+  .hero-grid,.about-grid,.tool-grid,.contact-grid{grid-template-columns:1fr;gap:2.4rem}
+  .side-card{max-width:30rem}
+  .grid3{grid-template-columns:repeat(2,1fr)}
+}
+/* language switcher */
+.lang-switch{display:flex;gap:.25rem;background:var(--soft);border:1px solid var(--line2);border-radius:999px;padding:.25rem;flex:none}
+.lang-switch button{border:0;background:transparent;color:var(--muted);font-family:inherit;font-weight:700;font-size:.88rem;min-height:38px;min-width:46px;padding:.35rem .7rem;border-radius:999px;cursor:pointer;transition:background .18s,color .18s}
+.lang-switch button:hover{color:var(--ink)}
+.lang-switch button[aria-pressed="true"]{background:var(--grad);color:var(--on-accent)}
+.lang-in-nav{display:none}
+.slogan-sub{color:var(--muted);font-size:.95rem;font-weight:600;margin:.35rem 0 0}
+.slogan-sub[hidden]{display:none}
+.quote-card .slogan-sub{margin-top:.8rem}
+.footer-in .slogan-sub{font-size:.88rem;margin-top:.15rem}
+/* LTR (French / English) */
+html[dir="ltr"] body{font-family:"Manrope","IBM Plex Sans Arabic",system-ui,"Segoe UI",sans-serif;line-height:1.65}
+html[dir="ltr"] h1{line-height:1.18}
+html[dir="ltr"] h2{line-height:1.3}
+html[dir="ltr"] .svc .ask svg,html[dir="ltr"] .guide .go svg{transform:scaleX(-1)}
+html[dir="ltr"] .svc .ask:hover svg{transform:scaleX(-1) translateX(4px)}
+html[dir="ltr"] .clink .arr svg{transform:scaleX(-1)}
+@media (max-width:1080px){
+  .lang-in-nav{display:flex;align-self:flex-start;margin:.45rem .8rem .25rem}
+  .header-in{gap:.6rem}
+  .lang-switch{margin-inline-start:auto}
+  .menu-btn{margin-inline-start:0}
+}
+@media (max-width:520px){
+  .brand .sub{display:none}
+  .brand .name{font-size:.95rem}
+  .mark{width:40px;height:40px;border-radius:11px}
+  .lang-switch button{min-width:38px;min-height:36px;padding:.3rem .5rem;font-size:.84rem}
+  .menu-btn{width:42px;height:42px}
+}
+@media (max-width:680px){
+  .wrap{width:calc(100% - 32px)}
+  .hero{padding:3rem 0 3.6rem}
+  section{padding:3.4rem 0}
+  .grid3,.steps{grid-template-columns:1fr}
+  .hero-ctas .btn{flex:1 1 100%}
+  .card{padding:1.45rem 1.3rem}
+  .net-world{width:min(300px,100%)}
+  .server-rack{width:84px}
+  .side-rows{gap:.75rem .55rem}
+  .side-rows div{font-size:.88rem;gap:.5rem}
+  .side-rows .ic{width:34px;height:34px}
+}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap header-in">
+    <a class="brand" href="#home" aria-label="KramoTECH — الرئيسية">
+      <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3z"/></svg></span>
+      <span class="name">Kramo<em>TECH</em><span class="sub">AMINE TECHNIKA</span></span>
+    </a>
+    <div class="lang-switch" role="group" aria-label="اختيار اللغة">
+      <button type="button" data-lang-btn="ar" aria-label="العربية" aria-pressed="true">عربي</button>
+      <button type="button" data-lang-btn="fr" aria-label="Français" aria-pressed="false">FR</button>
+      <button type="button" data-lang-btn="en" aria-label="English" aria-pressed="false">EN</button>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mainNav">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="main" id="mainNav" aria-label="التنقل الرئيسي">
+      <a href="#home">الرئيسية</a>
+      <a href="#services">الخدمات</a>
+      <a href="#how">كيفاش كنخدم</a>
+      <a href="#ktechpc">الأداة</a>
+      <a href="#guides">الشروحات</a>
+      <a href="#about">من أنا</a>
+      <a href="#contact">التواصل</a>
+      <div class="lang-switch lang-in-nav" role="group" aria-label="اختيار اللغة">
+        <button type="button" data-lang-btn="ar" aria-label="العربية" aria-pressed="true">عربي</button>
+        <button type="button" data-lang-btn="fr" aria-label="Français" aria-pressed="false">FR</button>
+        <button type="button" data-lang-btn="en" aria-label="English" aria-pressed="false">EN</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<div class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="badge"><span class="dot" aria-hidden="true"></span>صيانة • شبكات • دعم تقني</span>
+      <h1>السيستم طاح؟<br />أنا أمين، <span class="grad">كنصلحو.</span></h1>
+      <p class="hero-sub"><strong>تقني ومطوّر ومسؤول صيانة في الشركات بالمغرب.</strong> كنعاون الشركات والمحلات والأفراد يرجعو يخدمو بسرعة: صيانة الحواسيب، الشبكات والواي فاي، الطابعات، والدعم عن بُعد — بتشخيص واضح وشرح مبسط.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="#contact">تواصل معايا</a>
+        <a class="btn btn-ghost" href="https://github.com/kramoamine/apps/releases/download/v1.0.0/K.TECH-PC.exe">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5M4 20h16"/></svg>
+          حمّل <span class="latin">K.TECH-PC</span> مجانًا
+        </a>
+      </div>
+      <div class="hero-meta">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg>تشخيص واضح قبل الإصلاح</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="11" rx="2"/><path d="M2 20h20"/></svg>دعم عن بُعد وحضوريًا</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4a2 2 0 0 1 2-2h13v18H7a2 2 0 0 0-2 2z"/><path d="M5 18a2 2 0 0 1 2-2h13"/></svg>شروحات مبسطة بالعربية</span>
+      </div>
+    </div>
+    <aside class="side-card reveal" aria-label="بطاقة تعريفية">
+      <div class="net-world" id="netWorld">
+        <canvas id="netCanvas" role="img" aria-label="كرة شبكات دوّارة فيها عقد وروابط مضيئة، وفي قلبها سيرفر"></canvas>
+        <div class="server-rack" aria-hidden="true">
+          <div class="unit"><span class="led"></span><span class="slot"></span><span class="led b"></span></div>
+          <div class="unit"><span class="led b"></span><span class="slot"></span><span class="led"></span></div>
+          <div class="unit"><span class="led"></span><span class="slot"></span><span class="led b"></span></div>
+        </div>
+      </div>
+      <p class="net-caption">سيرفر في قلب عالم الشبكات</p>
+      <p class="pname">AMINE TECHNIKA</p>
+      <p class="slogan">ماشي مهم… حتى يحتاجوك</p>
+      <p class="slogan-sub" hidden></p>
+      <div class="side-rows">
+        <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="11" rx="2"/><path d="M2 20h20"/></svg></span>صيانة الحواسيب والمكاتب</div>
+        <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2.5 9a15 15 0 0 1 19 0M5.5 12.5a10.5 10.5 0 0 1 13 0M8.6 16a6 6 0 0 1 6.8 0"/><circle cx="12" cy="19.4" r="1.3" fill="currentColor" stroke="none"/></svg></span>الشبكات والواي فاي</div>
+        <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="7" rx="1"/></svg></span>الطابعات وتجهيزات المكتب</div>
+        <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13a8 8 0 0 1 16 0"/><rect x="2.5" y="13" width="4" height="6" rx="2"/><rect x="17.5" y="13" width="4" height="6" rx="2"/><path d="M19.5 19a3 3 0 0 1-3 3h-3"/></svg></span>دعم سريع عن بُعد</div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <p class="kicker">الخدمات</p>
+    <h2>شنو نقدر نصلح ليك؟</h2>
+    <p class="sec-sub">خدمات تقنية للشركات والمحلات والأفراد، حضوريًا أو عن بُعد، مع شرح واضح للمشكل والحل قبل ما نبداو.</p>
+    <div class="grid3">
+      <article class="card svc reveal"><span class="num" aria-hidden="true">01</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="11" rx="2"/><path d="M2 20h20"/></svg></span><h3>صيانة الحواسيب</h3><p>حاسوب بطيء، كيتعلّق، أو ما كيشتغلش؟ تشخيص الأعطال، ترقية الذاكرة والتخزين، وتنظيف وصيانة دورية باش يرجع خفيف وسريع.</p><div class="tags"><span>تشخيص</span><span>ترقية</span><span>صيانة دورية</span></div><div class="spacer"></div><button class="ask" type="button" data-service="pc">اطلب هاد الخدمة <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m0 0 6-6m-6 6 6 6"/></svg></button></article>
+      <article class="card svc reveal"><span class="num" aria-hidden="true">02</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2.5 9a15 15 0 0 1 19 0M5.5 12.5a10.5 10.5 0 0 1 13 0M8.6 16a6 6 0 0 1 6.8 0"/><circle cx="12" cy="19.4" r="1.3" fill="currentColor" stroke="none"/></svg></span><h3>الشبكات والواي فاي</h3><p>تركيب وتكوين الشبكات المحلية، تقوية تغطية الواي فاي، وحل الانقطاعات اللي كتوقف الخدمة في المكتب أو المحل.</p><div class="tags"><span>واي فاي</span><span>شبكة محلية</span><span>حل الانقطاعات</span></div><div class="spacer"></div><button class="ask" type="button" data-service="network">اطلب هاد الخدمة <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m0 0 6-6m-6 6 6 6"/></svg></button></article>
+      <article class="card svc reveal"><span class="num" aria-hidden="true">03</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="7" rx="1"/></svg></span><h3>الطابعات والمكاتب</h3><p>تركيب الطابعات والماسحات، مشاركتها عبر الشبكة بين الموظفين، وحل مشاكل الطباعة اللي كتتعاود كل نهار.</p><div class="tags"><span>طابعات</span><span>ماسحات</span><span>مشاركة عبر الشبكة</span></div><div class="spacer"></div><button class="ask" type="button" data-service="printers">اطلب هاد الخدمة <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m0 0 6-6m-6 6 6 6"/></svg></button></article>
+      <article class="card svc reveal"><span class="num" aria-hidden="true">04</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7.5" height="7.5" rx="1.5"/><rect x="13" y="3.5" width="7.5" height="7.5" rx="1.5"/><rect x="3.5" y="13" width="7.5" height="7.5" rx="1.5"/><rect x="13" y="13" width="7.5" height="7.5" rx="1.5"/></svg></span><h3>ويندوز والبرامج</h3><p>تثبيت ويندوز والبرامج الأساسية، التعريفات والتحديثات، وحماية ملفاتك بنسخ احتياطي قبل أي تدخل.</p><div class="tags"><span>تثبيت</span><span>تعريفات</span><span>نسخ احتياطي</span></div><div class="spacer"></div><button class="ask" type="button" data-service="windows">اطلب هاد الخدمة <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m0 0 6-6m-6 6 6 6"/></svg></button></article>
+      <article class="card svc reveal"><span class="num" aria-hidden="true">05</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13a8 8 0 0 1 16 0"/><rect x="2.5" y="13" width="4" height="6" rx="2"/><rect x="17.5" y="13" width="4" height="6" rx="2"/><path d="M19.5 19a3 3 0 0 1-3 3h-3"/></svg></span><h3>دعم عن بُعد</h3><p>مشكل مستعجل وما تقدرش تستنى؟ كنتصل بيك عن بُعد ونحل أغلب مشاكل البرامج والإعدادات في نفس الجلسة.</p><div class="tags"><span>حل سريع</span><span>بلا تنقل</span><span>متابعة</span></div><div class="spacer"></div><button class="ask" type="button" data-service="remote">اطلب هاد الخدمة <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m0 0 6-6m-6 6 6 6"/></svg></button></article>
+      <article class="card svc reveal"><span class="num" aria-hidden="true">06</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 8-4.5 4L8 16M16 8l4.5 4L16 16M13.5 5l-3 14"/></svg></span><h3>تطوير أدوات ومواقع صغيرة</h3><p>أدوات ويندوز عملية بحال <span class="latin">K.TECH-PC</span>، وصفحات ومواقع تعريفية صغيرة للمحلات والخدمات.</p><div class="tags"><span>أدوات ويندوز</span><span>مواقع تعريفية</span><span>أتمتة بسيطة</span></div><div class="spacer"></div><button class="ask" type="button" data-service="dev">اطلب هاد الخدمة <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m0 0 6-6m-6 6 6 6"/></svg></button></article>
+    </div>
+  </div>
+</section>
+
+<!-- HOW -->
+<section id="how">
+  <div class="wrap">
+    <p class="kicker">طريقة العمل</p>
+    <h2>كيفاش كنخدم؟</h2>
+    <p class="sec-sub">ثلاث خطوات بسيطة، بلا تعقيد وبلا مفاجآت.</p>
+    <div class="steps">
+      <article class="card step reveal"><span class="step-num">1</span><h3>كتشرح المشكل</h3><p>صيفط رسالة فيها شنو واقع بالضبط: الجهاز، المشكل، وإمتى بدا. كل ما كانت التفاصيل واضحة، كان الحل أسرع.</p></article>
+      <article class="card step reveal"><span class="step-num">2</span><h3>تشخيص وحل واضح</h3><p>كنشخّص المشكل ونوضح ليك الحل والمدة المتوقعة قبل ما نبدا، باش تقرر وانت عارف شنو غادي يوقع.</p></article>
+      <article class="card step reveal"><span class="step-num">3</span><h3>إصلاح ومتابعة</h3><p>كنصلح ونتأكد أن كلشي خدام قدامك، ونشرح ليك كيفاش تتفادى نفس المشكل في المستقبل.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- K.TECH-PC -->
+<section id="ktechpc">
+  <div class="wrap tool-grid">
+    <div class="reveal">
+      <p class="kicker">أداة مجانية من <span class="latin">KramoTECH</span></p>
+      <h2>شخّص حاسوبك بـ <span class="latin">K.TECH-PC</span><span class="ver">v1.0.0</span></h2>
+      <p style="color:var(--muted);font-size:1.06rem;margin:0">تطبيق ويندوز مجاني كيعرض ليك معلومات الجهاز وكيختبر مكوناته في دقائق — مفيد قبل ما تشري حاسوب مستعمل، أو ملي يبدا جهازك يدير المشاكل.</p>
+      <ul class="tool-points">
+        <li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg></span><span><strong>معلومات الجهاز</strong>المعالج، الذاكرة، التخزين والنظام في نظرة وحدة.</span></li>
+        <li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg></span><span><strong>اختبارات المكونات</strong>الشاشة، الصوت، لوحة المفاتيح وباقي المكونات واحد بواحد.</span></li>
+        <li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg></span><span><strong>تقارير محفوظة</strong>نتائج التشخيص محفوظة باش تقارن حالة الجهاز مع الوقت.</span></li>
+      </ul>
+      <div class="hero-ctas" style="margin-bottom:0">
+        <a class="btn btn-primary" href="https://github.com/kramoamine/apps/releases/download/v1.0.0/K.TECH-PC.exe">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5M4 20h16"/></svg>
+          حمّل مجانًا لويندوز
+        </a>
+        <a class="btn btn-ghost" href="https://kramo-technologie.blogspot.com/2026/12/ktech-pc-kramotech-windows.html" target="_blank" rel="noopener">اقرأ تقديم الأداة</a>
+      </div>
+    </div>
+    <div class="app-window reveal" aria-hidden="true">
+      <div class="app-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="t">K.TECH-PC</span></div>
+      <div class="app-body">
+        <div class="app-head">
+          <span class="big-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M7 10h3l1.5-2.5L13 12l1.5-2H17"/></svg></span>
+          <span><span class="tname">K.TECH-PC</span><span class="ttag" style="display:block">تشخيص الحاسوب — <span class="latin">KramoTECH</span></span></span>
+        </div>
+        <div class="diag-rows">
+          <div>المعالج والذاكرة<span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg></span></div>
+          <div>القرص والتخزين<span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg></span></div>
+          <div>الشاشة والصوت<span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg></span></div>
+          <div>لوحة المفاتيح والمنافذ<span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg></span></div>
+        </div>
+        <div class="tags"><span>مجاني</span><span>ويندوز</span><span class="mono">v1.0.0</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GUIDES -->
+<section id="guides">
+  <div class="wrap">
+    <p class="kicker">شروحات <span class="latin">KramoTECH</span></p>
+    <h2>برامج مشروحة بالعربية</h2>
+    <p class="sec-sub">شروحات مبسطة وروابط رسمية لأدوات كنستعملها في الخدمة اليومية، على موقع <span class="latin">KramoTECH</span> الحالي.</p>
+    <div class="grid3">
+      <a class="card guide reveal" href="https://kramo-technologie.blogspot.com/2026/12/rufus.html" target="_blank" rel="noopener"><span class="mono">R</span><span><h3 class="latin">Rufus</h3><p>صاوب مفتاح USB قابل للإقلاع لتثبيت ويندوز أو لينكس في دقائق.</p><span class="go">اقرأ الشرح <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m0 0 6-6m-6 6 6 6"/></svg></span></span></a>
+      <a class="card guide reveal" href="https://kramo-technologie.blogspot.com/" target="_blank" rel="noopener"><span class="mono">W</span><span><h3 class="latin">Wireshark</h3><p>حلّل حركة الشبكة وشخّص مشاكل الاتصال بدقة.</p><span class="go">شوف في الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m0 0 6-6m-6 6 6 6"/></svg></span></span></a>
+      <a class="card guide reveal" href="https://kramo-technologie.blogspot.com/" target="_blank" rel="noopener"><span class="mono">P</span><span><h3 class="latin">PotPlayer</h3><p>مشغّل فيديو خفيف وقوي، كيدعم تقريبًا جميع الصيغ.</p><span class="go">شوف في الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m0 0 6-6m-6 6 6 6"/></svg></span></span></a>
+      <a class="card guide reveal" href="https://kramo-technologie.blogspot.com/" target="_blank" rel="noopener"><span class="mono">C</span><span><h3 class="latin">Google Chrome</h3><p>المتصفح الأكثر انتشارًا، مع نصائح باش يبقى خفيف وسريع.</p><span class="go">شوف في الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m0 0 6-6m-6 6 6 6"/></svg></span></span></a>
+      <a class="card guide reveal" href="https://kramo-technologie.blogspot.com/" target="_blank" rel="noopener"><span class="mono">B</span><span><h3 class="latin">Brave</h3><p>متصفح سريع كيحجب الإعلانات والتتبع ويحترم الخصوصية.</p><span class="go">شوف في الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m0 0 6-6m-6 6 6 6"/></svg></span></span></a>
+      <a class="card guide reveal" href="https://kramo-technologie.blogspot.com/" target="_blank" rel="noopener"><span class="mono">Wr</span><span><h3 class="latin">WinRAR</h3><p>ضغط وفك ضغط ملفات ZIP وRAR ببساطة.</p><span class="go">شوف في الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m0 0 6-6m-6 6 6 6"/></svg></span></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <p class="kicker">من أنا</p>
+    <h2>أمين — <span class="latin">AMINE TECHNIKA</span></h2>
+    <p class="sec-sub">تقنية وكوميديا بالدارجة، من مواقف حقيقية في الخدمة.</p>
+    <div class="about-grid">
+      <article class="card about-main reveal">
+        <p>أنا <strong>أمين</strong>، تقني ومطوّر ومسؤول صيانة في الشركات. في النهار كنصلح السيستمات والطابعات والشبكات، وفي <strong class="latin">AMINE TECHNIKA</strong> كنحوّل مواقف الخدمة الحقيقية — مدير، زبناء، أعطال مفاجئة — إلى محتوى قصير كيضحّك وكيعلّم في نفس الوقت.</p>
+        <p>وعلى <strong class="latin">KramoTECH</strong> كنشر شروحات تقنية مبسطة بالعربية وأدوات مجانية بحال <strong class="latin">K.TECH-PC</strong>، باش أي واحد يقدر يفهم جهازه ويصلح المشاكل البسيطة بنفسه.</p>
+        <div class="tags"><span>مواقف حقيقية من العمل</span><span>شروحات بالعربية</span><span>أدوات مجانية</span></div>
+      </article>
+      <article class="card quote-card reveal">
+        <p class="q">«ماشي مهم…<br /><span class="grad">حتى يحتاجوك»</span></p>
+        <p class="slogan-sub" hidden></p>
+        <p class="who">AMINE TECHNIKA</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <p class="kicker">التواصل</p>
+    <h2>عندك مشكل تقني؟ صيفط رسالة</h2>
+    <p class="sec-sub">جهّز رسالتك بالأداة اللي تحت، انسخها، وصيفطها ليا في إنستغرام. كل ما شرحت المشكل مزيان، كان الرد أسرع.</p>
+    <div class="contact-grid">
+      <div class="contact-links">
+        <a class="clink reveal" href="https://www.instagram.com/aminetechnika/" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.2 6.8v.01"/></svg></span><span><span class="lbl">إنستغرام — أسرع طريقة للتواصل</span><span class="val latin">@aminetechnika</span></span><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 7 7 17M15 17H7V9"/></svg></span></a>
+        <a class="clink reveal" href="https://www.youtube.com/@kramotech-tutorials" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="m10 9.5 5 2.5-5 2.5z" fill="currentColor" stroke="none"/></svg></span><span><span class="lbl">يوتيوب — شروحات تقنية</span><span class="val latin">KramoTECH</span></span><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 7 7 17M15 17H7V9"/></svg></span></a>
+        <a class="clink reveal" href="https://kramo-technologie.blogspot.com/" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg></span><span><span class="lbl">الموقع الحالي</span><span class="val latin">KramoTECH</span></span><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 7 7 17M15 17H7V9"/></svg></span></a>
+        <div class="clink soon reveal" aria-label="واتساب: قريبًا"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.6A8.5 8.5 0 1 1 21 11.5z"/></svg></span><span><span class="lbl">واتساب</span><span class="val">قريبًا</span></span><span class="soon-pill">قريبًا</span></div>
+      </div>
+      <div class="card helper reveal">
+        <h3>جهّز رسالتك</h3>
+        <p class="intro">اختار الخدمة واشرح المشكل، وغادي نصاوب ليك رسالة جاهزة للنسخ والإرسال.</p>
+        <div class="field">
+          <label for="svcSelect">الخدمة اللي محتاجها</label>
+          <select id="svcSelect">
+            <option value="pc">صيانة الحواسيب</option>
+            <option value="network">الشبكات والواي فاي</option>
+            <option value="printers">الطابعات والمكاتب</option>
+            <option value="windows">ويندوز والبرامج</option>
+            <option value="remote">دعم عن بُعد</option>
+            <option value="dev">تطوير أدوات ومواقع صغيرة</option>
+            <option value="other">شي حاجة أخرى</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="probText">شنو هو المشكل؟</label>
+          <textarea id="probText" placeholder="مثال: الحاسوب ولى بطيء بزاف من الأسبوع اللي فات، والطابعة ما كتطبعش من الشبكة…"></textarea>
+        </div>
+        <div class="field">
+          <label for="nameText">الاسم (اختياري)</label>
+          <input id="nameText" type="text" placeholder="اسمك أو اسم المحل / الشركة" />
+        </div>
+        <div class="helper-actions">
+          <button class="btn btn-primary" type="button" id="makeMsg">جهّز الرسالة</button>
+          <button class="btn btn-ghost" type="button" id="copyMsg">انسخ الرسالة</button>
+        </div>
+        <div class="msg-out" id="msgOut" aria-live="polite"></div>
+        <p class="copy-note" id="copyNote" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap footer-in">
+    <div>
+      <div class="fname">Kramo<em>TECH</em></div>
+      <div class="fslogan">ماشي مهم… حتى يحتاجوك</div>
+      <div class="slogan-sub" hidden></div>
+    </div>
+    <div class="copy">© <span id="year">2026</span> <span class="latin">AMINE TECHNIKA</span> — صيانة، شبكات ودعم تقني بالمغرب</div>
+  </div>
+</footer>
+
+<script>
+document.documentElement.classList.add('js');
+var menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('mainNav');
+menuBtn.addEventListener('click',function(){
+  var open=nav.classList.toggle('open');
+  menuBtn.setAttribute('aria-expanded',open?'true':'false');
+  menuBtn.setAttribute('aria-label',open?UI[currentLang].menuClose:UI[currentLang].menuOpen);
+});
+nav.addEventListener('click',function(e){
+  if(e.target.closest('a')){nav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}
+});
+document.getElementById('year').textContent=new Date().getFullYear();
+/* ---------- trilingual: Arabic/Darija (RTL) · Français · English (LTR) ---------- */
+var I18N={fr:{"الرئيسية": "Accueil", "الخدمات": "Services", "كيفاش كنخدم": "Comment je travaille", "الأداة": "L’outil", "الشروحات": "Tutoriels", "من أنا": "À propos", "التواصل": "Contact", "صيانة • شبكات • دعم تقني": "Maintenance • Réseaux • Support technique", "السيستم طاح؟": "Le système est tombé ?", "أنا أمين،": "Moi, c’est Amine,", "كنصلحو.": "je le répare.", "تقني ومطوّر ومسؤول صيانة في الشركات بالمغرب.": "Technicien, développeur et responsable maintenance en entreprise au Maroc.", "كنعاون الشركات والمحلات والأفراد يرجعو يخدمو بسرعة: صيانة الحواسيب، الشبكات والواي فاي، الطابعات، والدعم عن بُعد — بتشخيص واضح وشرح مبسط.": "J’aide les entreprises, les commerces et les particuliers à reprendre le travail rapidement : maintenance informatique, réseaux et Wi-Fi, imprimantes et assistance à distance — avec un diagnostic clair et des explications simples.", "تواصل معايا": "Me contacter", "حمّل": "Télécharger", "مجانًا": "gratuitement", "تشخيص واضح قبل الإصلاح": "Diagnostic clair avant réparation", "دعم عن بُعد وحضوريًا": "Assistance à distance et sur place", "شروحات مبسطة بالعربية": "Tutoriels simples en arabe", "سيرفر في قلب عالم الشبكات": "Un serveur au cœur du monde des réseaux", "أ": "A", "صيانة الحواسيب والمكاتب": "Maintenance PC et bureaux", "الشبكات والواي فاي": "Réseaux et Wi-Fi", "الطابعات وتجهيزات المكتب": "Imprimantes et équipement de bureau", "دعم سريع عن بُعد": "Assistance rapide à distance", "شنو نقدر نصلح ليك؟": "Qu’est-ce que je peux réparer pour vous ?", "خدمات تقنية للشركات والمحلات والأفراد، حضوريًا أو عن بُعد، مع شرح واضح للمشكل والحل قبل ما نبداو.": "Des services techniques pour les entreprises, les commerces et les particuliers, sur place ou à distance, avec une explication claire du problème et de la solution avant de commencer.", "صيانة الحواسيب": "Maintenance informatique", "حاسوب بطيء، كيتعلّق، أو ما كيشتغلش؟ تشخيص الأعطال، ترقية الذاكرة والتخزين، وتنظيف وصيانة دورية باش يرجع خفيف وسريع.": "Un PC lent, qui se bloque ou ne démarre plus ? Diagnostic des pannes, mise à niveau de la mémoire et du stockage, nettoyage et maintenance régulière pour le rendre à nouveau rapide.", "تشخيص": "Diagnostic", "ترقية": "Mise à niveau", "صيانة دورية": "Maintenance régulière", "اطلب هاد الخدمة": "Demander ce service", "تركيب وتكوين الشبكات المحلية، تقوية تغطية الواي فاي، وحل الانقطاعات اللي كتوقف الخدمة في المكتب أو المحل.": "Installation et configuration de réseaux locaux, amélioration de la couverture Wi-Fi et résolution des coupures qui bloquent le travail au bureau ou au magasin.", "واي فاي": "Wi-Fi", "شبكة محلية": "Réseau local", "حل الانقطاعات": "Résolution des coupures", "الطابعات والمكاتب": "Imprimantes et bureaux", "تركيب الطابعات والماسحات، مشاركتها عبر الشبكة بين الموظفين، وحل مشاكل الطباعة اللي كتتعاود كل نهار.": "Installation d’imprimantes et de scanners, partage sur le réseau entre les employés et résolution des problèmes d’impression qui reviennent chaque jour.", "طابعات": "Imprimantes", "ماسحات": "Scanners", "مشاركة عبر الشبكة": "Partage réseau", "ويندوز والبرامج": "Windows et logiciels", "تثبيت ويندوز والبرامج الأساسية، التعريفات والتحديثات، وحماية ملفاتك بنسخ احتياطي قبل أي تدخل.": "Installation de Windows et des logiciels essentiels, pilotes et mises à jour, et sauvegarde de vos fichiers avant toute intervention.", "تثبيت": "Installation", "تعريفات": "Pilotes", "نسخ احتياطي": "Sauvegarde", "دعم عن بُعد": "Assistance à distance", "مشكل مستعجل وما تقدرش تستنى؟ كنتصل بيك عن بُعد ونحل أغلب مشاكل البرامج والإعدادات في نفس الجلسة.": "Un problème urgent qui ne peut pas attendre ? Je me connecte à distance et je résous la plupart des problèmes de logiciels et de réglages dans la même session.", "حل سريع": "Solution rapide", "بلا تنقل": "Sans déplacement", "متابعة": "Suivi", "تطوير أدوات ومواقع صغيرة": "Outils et petits sites web", "أدوات ويندوز عملية بحال": "Des outils Windows pratiques comme", "، وصفحات ومواقع تعريفية صغيرة للمحلات والخدمات.": ", ainsi que de petits sites vitrines pour les commerces et les services.", "أدوات ويندوز": "Outils Windows", "مواقع تعريفية": "Sites vitrines", "أتمتة بسيطة": "Automatisation simple", "طريقة العمل": "Ma méthode", "كيفاش كنخدم؟": "Comment je travaille ?", "ثلاث خطوات بسيطة، بلا تعقيد وبلا مفاجآت.": "Trois étapes simples, sans complication ni surprise.", "كتشرح المشكل": "Vous expliquez le problème", "صيفط رسالة فيها شنو واقع بالضبط: الجهاز، المشكل، وإمتى بدا. كل ما كانت التفاصيل واضحة، كان الحل أسرع.": "Envoyez un message décrivant exactement ce qui se passe : l’appareil, le problème et depuis quand. Plus les détails sont clairs, plus la solution est rapide.", "تشخيص وحل واضح": "Diagnostic et solution claire", "كنشخّص المشكل ونوضح ليك الحل والمدة المتوقعة قبل ما نبدا، باش تقرر وانت عارف شنو غادي يوقع.": "Je diagnostique le problème et je vous explique la solution et le délai estimé avant de commencer, pour que vous décidiez en toute connaissance de cause.", "إصلاح ومتابعة": "Réparation et suivi", "كنصلح ونتأكد أن كلشي خدام قدامك، ونشرح ليك كيفاش تتفادى نفس المشكل في المستقبل.": "Je répare, je vérifie devant vous que tout fonctionne, et je vous explique comment éviter le même problème à l’avenir.", "أداة مجانية من": "Un outil gratuit de", "شخّص حاسوبك بـ": "Diagnostiquez votre PC avec", "تطبيق ويندوز مجاني كيعرض ليك معلومات الجهاز وكيختبر مكوناته في دقائق — مفيد قبل ما تشري حاسوب مستعمل، أو ملي يبدا جهازك يدير المشاكل.": "Une application Windows gratuite qui affiche les informations de votre machine et teste ses composants en quelques minutes — utile avant d’acheter un PC d’occasion, ou quand votre appareil commence à poser des problèmes.", "معلومات الجهاز": "Informations de la machine", "المعالج، الذاكرة، التخزين والنظام في نظرة وحدة.": "Processeur, mémoire, stockage et système en un coup d’œil.", "اختبارات المكونات": "Tests des composants", "الشاشة، الصوت، لوحة المفاتيح وباقي المكونات واحد بواحد.": "Écran, son, clavier et autres composants, un par un.", "تقارير محفوظة": "Rapports enregistrés", "نتائج التشخيص محفوظة باش تقارن حالة الجهاز مع الوقت.": "Les résultats du diagnostic sont enregistrés pour comparer l’état de la machine au fil du temps.", "حمّل مجانًا لويندوز": "Télécharger gratuitement pour Windows", "اقرأ تقديم الأداة": "Lire la présentation de l’outil", "تشخيص الحاسوب —": "Diagnostic PC —", "المعالج والذاكرة": "Processeur et mémoire", "القرص والتخزين": "Disque et stockage", "الشاشة والصوت": "Écran et son", "لوحة المفاتيح والمنافذ": "Clavier et ports", "مجاني": "Gratuit", "ويندوز": "Windows", "شروحات": "Tutoriels", "برامج مشروحة بالعربية": "Des logiciels expliqués en arabe", "شروحات مبسطة وروابط رسمية لأدوات كنستعملها في الخدمة اليومية، على موقع": "Des tutoriels simples et des liens officiels vers des outils que j’utilise au quotidien, sur le site", "الحالي.": ".", "صاوب مفتاح USB قابل للإقلاع لتثبيت ويندوز أو لينكس في دقائق.": "Créez une clé USB bootable pour installer Windows ou Linux en quelques minutes.", "اقرأ الشرح": "Lire le tutoriel", "حلّل حركة الشبكة وشخّص مشاكل الاتصال بدقة.": "Analysez le trafic réseau et diagnostiquez précisément les problèmes de connexion.", "شوف في الموقع": "Voir sur le site", "مشغّل فيديو خفيف وقوي، كيدعم تقريبًا جميع الصيغ.": "Un lecteur vidéo léger et puissant, compatible avec presque tous les formats.", "المتصفح الأكثر انتشارًا، مع نصائح باش يبقى خفيف وسريع.": "Le navigateur le plus répandu, avec des conseils pour le garder léger et rapide.", "متصفح سريع كيحجب الإعلانات والتتبع ويحترم الخصوصية.": "Un navigateur rapide qui bloque les publicités et le suivi, et respecte la vie privée.", "ضغط وفك ضغط ملفات ZIP وRAR ببساطة.": "Compressez et décompressez simplement vos fichiers ZIP et RAR.", "أمين —": "Amine —", "تقنية وكوميديا بالدارجة، من مواقف حقيقية في الخدمة.": "Tech et comédie en darija, tirées de situations réelles au travail.", "أنا": "Moi, c’est", "أمين": "Amine", "، تقني ومطوّر ومسؤول صيانة في الشركات. في النهار كنصلح السيستمات والطابعات والشبكات، وفي": ", technicien, développeur et responsable maintenance en entreprise. Le jour, je répare les systèmes, les imprimantes et les réseaux, et sur", "كنحوّل مواقف الخدمة الحقيقية — مدير، زبناء، أعطال مفاجئة — إلى محتوى قصير كيضحّك وكيعلّم في نفس الوقت.": "je transforme les situations réelles du travail — manager, clients, pannes surprises — en contenus courts qui font rire et apprennent en même temps.", "وعلى": "Et sur", "كنشر شروحات تقنية مبسطة بالعربية وأدوات مجانية بحال": "je publie des tutoriels techniques simples en arabe et des outils gratuits comme", "، باش أي واحد يقدر يفهم جهازه ويصلح المشاكل البسيطة بنفسه.": ", pour que chacun puisse comprendre son appareil et résoudre les petits problèmes tout seul.", "مواقف حقيقية من العمل": "Situations réelles au travail", "شروحات بالعربية": "Tutoriels en arabe", "أدوات مجانية": "Outils gratuits", "عندك مشكل تقني؟ صيفط رسالة": "Un problème technique ? Envoyez un message", "جهّز رسالتك بالأداة اللي تحت، انسخها، وصيفطها ليا في إنستغرام. كل ما شرحت المشكل مزيان، كان الرد أسرع.": "Préparez votre message avec l’outil ci-dessous, copiez-le et envoyez-le-moi sur Instagram. Plus le problème est bien expliqué, plus la réponse est rapide.", "إنستغرام — أسرع طريقة للتواصل": "Instagram — le moyen le plus rapide de me joindre", "يوتيوب — شروحات تقنية": "YouTube — tutoriels techniques", "الموقع الحالي": "Site actuel", "واتساب": "WhatsApp", "قريبًا": "Bientôt", "جهّز رسالتك": "Préparez votre message", "اختار الخدمة واشرح المشكل، وغادي نصاوب ليك رسالة جاهزة للنسخ والإرسال.": "Choisissez le service et décrivez le problème, et je vous prépare un message prêt à copier et à envoyer.", "الخدمة اللي محتاجها": "Le service dont vous avez besoin", "شي حاجة أخرى": "Autre chose", "شنو هو المشكل؟": "Quel est le problème ?", "الاسم (اختياري)": "Nom (optionnel)", "جهّز الرسالة": "Préparer le message", "انسخ الرسالة": "Copier le message", "— صيانة، شبكات ودعم تقني بالمغرب": "— maintenance, réseaux et support technique au Maroc"},en:{"الرئيسية": "Home", "الخدمات": "Services", "كيفاش كنخدم": "How I work", "الأداة": "The tool", "الشروحات": "Tutorials", "من أنا": "About", "التواصل": "Contact", "صيانة • شبكات • دعم تقني": "Repair • Networks • Tech support", "السيستم طاح؟": "System down?", "أنا أمين،": "I’m Amine,", "كنصلحو.": "I fix it.", "تقني ومطوّر ومسؤول صيانة في الشركات بالمغرب.": "Technician, developer and IT maintenance lead in companies in Morocco.", "كنعاون الشركات والمحلات والأفراد يرجعو يخدمو بسرعة: صيانة الحواسيب، الشبكات والواي فاي، الطابعات، والدعم عن بُعد — بتشخيص واضح وشرح مبسط.": "I help businesses, shops and individuals get back to work fast: computer repair, networks and Wi-Fi, printers, and remote support — with a clear diagnosis and simple explanations.", "تواصل معايا": "Contact me", "حمّل": "Download", "مجانًا": "for free", "تشخيص واضح قبل الإصلاح": "Clear diagnosis before any repair", "دعم عن بُعد وحضوريًا": "Remote and on-site support", "شروحات مبسطة بالعربية": "Simple tutorials in Arabic", "سيرفر في قلب عالم الشبكات": "A server at the heart of the network world", "أ": "A", "صيانة الحواسيب والمكاتب": "PC & office maintenance", "الشبكات والواي فاي": "Networks & Wi-Fi", "الطابعات وتجهيزات المكتب": "Printers & office equipment", "دعم سريع عن بُعد": "Fast remote support", "شنو نقدر نصلح ليك؟": "What can I fix for you?", "خدمات تقنية للشركات والمحلات والأفراد، حضوريًا أو عن بُعد، مع شرح واضح للمشكل والحل قبل ما نبداو.": "Tech services for businesses, shops and individuals, on site or remotely, with a clear explanation of the problem and the fix before we start.", "صيانة الحواسيب": "Computer repair", "حاسوب بطيء، كيتعلّق، أو ما كيشتغلش؟ تشخيص الأعطال، ترقية الذاكرة والتخزين، وتنظيف وصيانة دورية باش يرجع خفيف وسريع.": "A slow PC that freezes or won’t start? Fault diagnosis, memory and storage upgrades, cleaning and regular maintenance to make it fast again.", "تشخيص": "Diagnosis", "ترقية": "Upgrades", "صيانة دورية": "Regular maintenance", "اطلب هاد الخدمة": "Request this service", "تركيب وتكوين الشبكات المحلية، تقوية تغطية الواي فاي، وحل الانقطاعات اللي كتوقف الخدمة في المكتب أو المحل.": "Local network setup and configuration, stronger Wi-Fi coverage, and fixing the dropouts that stop work in your office or shop.", "واي فاي": "Wi-Fi", "شبكة محلية": "Local network", "حل الانقطاعات": "Fixing dropouts", "الطابعات والمكاتب": "Printers & office equipment", "تركيب الطابعات والماسحات، مشاركتها عبر الشبكة بين الموظفين، وحل مشاكل الطباعة اللي كتتعاود كل نهار.": "Printer and scanner setup, sharing them over the network between staff, and fixing the printing problems that come back every day.", "طابعات": "Printers", "ماسحات": "Scanners", "مشاركة عبر الشبكة": "Network sharing", "ويندوز والبرامج": "Windows & software", "تثبيت ويندوز والبرامج الأساسية، التعريفات والتحديثات، وحماية ملفاتك بنسخ احتياطي قبل أي تدخل.": "Windows and essential software installation, drivers and updates, with your files backed up before any work begins.", "تثبيت": "Installation", "تعريفات": "Drivers", "نسخ احتياطي": "Backup", "دعم عن بُعد": "Remote support", "مشكل مستعجل وما تقدرش تستنى؟ كنتصل بيك عن بُعد ونحل أغلب مشاكل البرامج والإعدادات في نفس الجلسة.": "An urgent problem that can’t wait? I connect remotely and fix most software and settings issues in the same session.", "حل سريع": "Fast fix", "بلا تنقل": "No travel needed", "متابعة": "Follow-up", "تطوير أدوات ومواقع صغيرة": "Tools & small websites", "أدوات ويندوز عملية بحال": "Practical Windows tools like", "، وصفحات ومواقع تعريفية صغيرة للمحلات والخدمات.": ", plus small showcase pages and websites for shops and services.", "أدوات ويندوز": "Windows tools", "مواقع تعريفية": "Showcase websites", "أتمتة بسيطة": "Simple automation", "طريقة العمل": "My process", "كيفاش كنخدم؟": "How I work", "ثلاث خطوات بسيطة، بلا تعقيد وبلا مفاجآت.": "Three simple steps, no complications and no surprises.", "كتشرح المشكل": "You describe the problem", "صيفط رسالة فيها شنو واقع بالضبط: الجهاز، المشكل، وإمتى بدا. كل ما كانت التفاصيل واضحة، كان الحل أسرع.": "Send a message explaining exactly what’s happening: the device, the problem, and when it started. The clearer the details, the faster the fix.", "تشخيص وحل واضح": "Clear diagnosis and fix", "كنشخّص المشكل ونوضح ليك الحل والمدة المتوقعة قبل ما نبدا، باش تقرر وانت عارف شنو غادي يوقع.": "I diagnose the problem and explain the fix and expected timeframe before starting, so you decide knowing exactly what will happen.", "إصلاح ومتابعة": "Repair and follow-up", "كنصلح ونتأكد أن كلشي خدام قدامك، ونشرح ليك كيفاش تتفادى نفس المشكل في المستقبل.": "I fix it, check everything works in front of you, and explain how to avoid the same problem in the future.", "أداة مجانية من": "A free tool from", "شخّص حاسوبك بـ": "Diagnose your PC with", "تطبيق ويندوز مجاني كيعرض ليك معلومات الجهاز وكيختبر مكوناته في دقائق — مفيد قبل ما تشري حاسوب مستعمل، أو ملي يبدا جهازك يدير المشاكل.": "A free Windows app that shows your machine’s details and tests its components in minutes — handy before buying a used PC, or when your device starts acting up.", "معلومات الجهاز": "Device information", "المعالج، الذاكرة، التخزين والنظام في نظرة وحدة.": "Processor, memory, storage and system at a glance.", "اختبارات المكونات": "Component tests", "الشاشة، الصوت، لوحة المفاتيح وباقي المكونات واحد بواحد.": "Screen, sound, keyboard and the rest of the components, one by one.", "تقارير محفوظة": "Saved reports", "نتائج التشخيص محفوظة باش تقارن حالة الجهاز مع الوقت.": "Diagnostic results are saved so you can compare your device’s condition over time.", "حمّل مجانًا لويندوز": "Download free for Windows", "اقرأ تقديم الأداة": "Read the tool introduction", "تشخيص الحاسوب —": "PC diagnostics —", "المعالج والذاكرة": "Processor & memory", "القرص والتخزين": "Disk & storage", "الشاشة والصوت": "Screen & sound", "لوحة المفاتيح والمنافذ": "Keyboard & ports", "مجاني": "Free", "ويندوز": "Windows", "شروحات": "Tutorials", "برامج مشروحة بالعربية": "Software explained in Arabic", "شروحات مبسطة وروابط رسمية لأدوات كنستعملها في الخدمة اليومية، على موقع": "Simple tutorials and official links for tools I use in my daily work, on the", "الحالي.": "site.", "صاوب مفتاح USB قابل للإقلاع لتثبيت ويندوز أو لينكس في دقائق.": "Create a bootable USB drive to install Windows or Linux in minutes.", "اقرأ الشرح": "Read the tutorial", "حلّل حركة الشبكة وشخّص مشاكل الاتصال بدقة.": "Analyze network traffic and pinpoint connection problems.", "شوف في الموقع": "See it on the site", "مشغّل فيديو خفيف وقوي، كيدعم تقريبًا جميع الصيغ.": "A light, powerful video player that supports almost every format.", "المتصفح الأكثر انتشارًا، مع نصائح باش يبقى خفيف وسريع.": "The most widely used browser, with tips to keep it light and fast.", "متصفح سريع كيحجب الإعلانات والتتبع ويحترم الخصوصية.": "A fast browser that blocks ads and tracking and respects your privacy.", "ضغط وفك ضغط ملفات ZIP وRAR ببساطة.": "Compress and extract ZIP and RAR files with ease.", "أمين —": "Amine —", "تقنية وكوميديا بالدارجة، من مواقف حقيقية في الخدمة.": "Tech and comedy in Darija, from real situations at work.", "أنا": "I’m", "أمين": "Amine", "، تقني ومطوّر ومسؤول صيانة في الشركات. في النهار كنصلح السيستمات والطابعات والشبكات، وفي": ", a technician, developer and IT maintenance lead in companies. By day I fix systems, printers and networks, and on", "كنحوّل مواقف الخدمة الحقيقية — مدير، زبناء، أعطال مفاجئة — إلى محتوى قصير كيضحّك وكيعلّم في نفس الوقت.": "I turn real work situations — managers, clients, surprise breakdowns — into short content that makes you laugh and learn at the same time.", "وعلى": "And on", "كنشر شروحات تقنية مبسطة بالعربية وأدوات مجانية بحال": "I publish simple tech tutorials in Arabic and free tools like", "، باش أي واحد يقدر يفهم جهازه ويصلح المشاكل البسيطة بنفسه.": ", so anyone can understand their device and fix simple problems themselves.", "مواقف حقيقية من العمل": "Real situations from work", "شروحات بالعربية": "Tutorials in Arabic", "أدوات مجانية": "Free tools", "عندك مشكل تقني؟ صيفط رسالة": "Got a tech problem? Send a message", "جهّز رسالتك بالأداة اللي تحت، انسخها، وصيفطها ليا في إنستغرام. كل ما شرحت المشكل مزيان، كان الرد أسرع.": "Prepare your message with the tool below, copy it, and send it to me on Instagram. The better you describe the problem, the faster the reply.", "إنستغرام — أسرع طريقة للتواصل": "Instagram — fastest way to reach me", "يوتيوب — شروحات تقنية": "YouTube — tech tutorials", "الموقع الحالي": "Current site", "واتساب": "WhatsApp", "قريبًا": "Coming soon", "جهّز رسالتك": "Prepare your message", "اختار الخدمة واشرح المشكل، وغادي نصاوب ليك رسالة جاهزة للنسخ والإرسال.": "Choose the service and describe the problem, and I’ll draft a message ready to copy and send.", "الخدمة اللي محتاجها": "The service you need", "شي حاجة أخرى": "Something else", "شنو هو المشكل؟": "What’s the problem?", "الاسم (اختياري)": "Name (optional)", "جهّز الرسالة": "Prepare message", "انسخ الرسالة": "Copy message", "— صيانة، شبكات ودعم تقني بالمغرب": "— PC repair, networks & tech support in Morocco"}};
+var UI={
+ ar:{title:'KramoTECH — AMINE TECHNIKA | صيانة ودعم تقني',
+     desc:'KramoTECH — AMINE TECHNIKA. صيانة الحواسيب، الشبكات والواي فاي، الطابعات، الدعم عن بُعد، أداة K.TECH-PC المجانية وشروحات تقنية مبسطة بالعربية.',
+     menuOpen:'فتح القائمة',menuClose:'إغلاق القائمة',brand:'KramoTECH — الرئيسية',nav:'التنقل الرئيسي',
+     card:'بطاقة تعريفية',wa:'واتساب: قريبًا',langGroup:'اختيار اللغة',sloganSub:'',
+     netLabel:'كرة شبكات دوّارة فيها عقد وروابط مضيئة، وفي قلبها سيرفر',
+     probPh:'مثال: الحاسوب ولى بطيء بزاف من الأسبوع اللي فات، والطابعة ما كتطبعش من الشبكة…',
+     namePh:'اسمك أو اسم المحل / الشركة',
+     msgHello:'السلام أمين، محتاج خدمة: ',msgProblem:'المشكل: ',msgName:'الاسم: ',msgThanks:'شكرًا!',
+     copied:'تنسخات الرسالة — صيفطها ليا في إنستغرام.',copyManual:'انسخ الرسالة يدويًا من الإطار اللي فوق.'},
+ fr:{title:'KramoTECH — AMINE TECHNIKA | Maintenance et support technique',
+     desc:'KramoTECH — AMINE TECHNIKA. Maintenance informatique, réseaux et Wi-Fi, imprimantes, assistance à distance, l’outil gratuit K.TECH-PC et des tutoriels techniques simples.',
+     menuOpen:'Ouvrir le menu',menuClose:'Fermer le menu',brand:'KramoTECH — accueil',nav:'Navigation principale',
+     card:'Carte de présentation',wa:'WhatsApp : bientôt',langGroup:'Choisir la langue',
+     netLabel:'Un globe réseau en rotation, avec des nœuds et des liens lumineux, et un serveur en son cœur',
+     sloganSub:'« Pas important… jusqu’à ce qu’on ait besoin de toi »',
+     probPh:'Ex. : le PC est devenu très lent depuis la semaine dernière, et l’imprimante n’imprime plus via le réseau…',
+     namePh:'Votre nom ou celui du magasin / de l’entreprise',
+     msgHello:'Bonjour Amine, j’ai besoin du service : ',msgProblem:'Problème : ',msgName:'Nom : ',msgThanks:'Merci !',
+     copied:'Message copié — envoyez-le-moi sur Instagram.',copyManual:'Copiez le message manuellement depuis l’encadré ci-dessus.'},
+ en:{title:'KramoTECH — AMINE TECHNIKA | PC repair & tech support',
+     desc:'KramoTECH — AMINE TECHNIKA. Computer repair, networks and Wi-Fi, printers, remote support, the free K.TECH-PC tool and simple tech tutorials.',
+     menuOpen:'Open menu',menuClose:'Close menu',brand:'KramoTECH — home',nav:'Main navigation',
+     card:'Profile card',wa:'WhatsApp: coming soon',langGroup:'Choose language',
+     netLabel:'A rotating network globe with glowing nodes and links, and a server at its heart',
+     sloganSub:'“Not important… until they need you”',
+     probPh:'E.g. my PC has been very slow since last week, and the printer no longer prints over the network…',
+     namePh:'Your name, or your shop / company name',
+     msgHello:'Hi Amine, I need this service: ',msgProblem:'Problem: ',msgName:'Name: ',msgThanks:'Thanks!',
+     copied:'Message copied — send it to me on Instagram.',copyManual:'Copy the message manually from the box above.'}
+};
+var currentLang='ar';
+/* remember every original (Arabic) text node so switching is lossless */
+var textNodes=[];
+(function(){
+  var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{
+    acceptNode:function(n){
+      if(!/[\u0600-\u06FF]/.test(n.nodeValue))return NodeFilter.FILTER_REJECT;
+      var p=n.parentElement;
+      if(!p||p.closest('script,style,.lang-switch,.slogan-sub,#msgOut,#copyNote'))return NodeFilter.FILTER_REJECT;
+      return NodeFilter.FILTER_ACCEPT;
+    }});
+  var n;while((n=walker.nextNode()))textNodes.push({node:n,original:n.nodeValue});
+})();
+function applyLang(lang){
+  currentLang=lang;
+  var ui=UI[lang],dict=I18N[lang];
+  document.documentElement.setAttribute('lang',lang);
+  document.documentElement.setAttribute('dir',lang==='ar'?'rtl':'ltr');
+  document.title=ui.title;
+  var meta=document.querySelector('meta[name="description"]');
+  if(meta)meta.setAttribute('content',ui.desc);
+  textNodes.forEach(function(item){
+    if(lang==='ar'){item.node.nodeValue=item.original;return;}
+    var m=item.original.match(/^(\s*)([\s\S]*?)(\s*)$/);
+    var core=m[2].trim();
+    if(dict&&Object.prototype.hasOwnProperty.call(dict,core)){
+      item.node.nodeValue=m[1]+dict[core]+m[3];
+    }else{
+      item.node.nodeValue=item.original; /* slogan stays in Darija */
+    }
+  });
+  document.querySelectorAll('.slogan-sub').forEach(function(el){
+    el.textContent=ui.sloganSub;
+    el.hidden=!ui.sloganSub;
+  });
+  document.querySelectorAll('[data-lang-btn]').forEach(function(b){
+    b.setAttribute('aria-pressed',b.getAttribute('data-lang-btn')===lang?'true':'false');
+  });
+  document.querySelectorAll('.lang-switch').forEach(function(g){g.setAttribute('aria-label',ui.langGroup);});
+  document.querySelector('.brand').setAttribute('aria-label',ui.brand);
+  nav.setAttribute('aria-label',ui.nav);
+  var card=document.querySelector('.side-card');if(card)card.setAttribute('aria-label',ui.card);
+  var netC=document.getElementById('netCanvas');if(netC)netC.setAttribute('aria-label',ui.netLabel);
+  var wa=document.querySelector('.clink.soon');if(wa)wa.setAttribute('aria-label',ui.wa);
+  menuBtn.setAttribute('aria-label',nav.classList.contains('open')?ui.menuClose:ui.menuOpen);
+  document.getElementById('probText').setAttribute('placeholder',ui.probPh);
+  document.getElementById('nameText').setAttribute('placeholder',ui.namePh);
+  /* keep a prepared message in the new language */
+  if(msgOut.classList.contains('show'))msgOut.textContent=buildMessage();
+  copyNote.textContent='';
+}
+document.querySelectorAll('[data-lang-btn]').forEach(function(btn){
+  btn.addEventListener('click',function(){applyLang(btn.getAttribute('data-lang-btn'));});
+});
+
+/* reveal on scroll */
+var io=('IntersectionObserver' in window)?new IntersectionObserver(function(entries){
+  entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});
+},{threshold:.08}):null;
+document.querySelectorAll('.reveal').forEach(function(el){if(io){io.observe(el);}else{el.classList.add('in');}});
+/* scroll-spy */
+var links=Array.prototype.slice.call(nav.querySelectorAll('a'));
+var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+if('IntersectionObserver' in window){
+  var spy=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        links.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+en.target.id);});
+      }
+    });
+  },{rootMargin:'-40% 0px -55% 0px'});
+  secs.forEach(function(s){spy.observe(s);});
+}
+/* message helper */
+var svcSelect=document.getElementById('svcSelect'),probText=document.getElementById('probText'),
+    nameText=document.getElementById('nameText'),msgOut=document.getElementById('msgOut'),
+    copyNote=document.getElementById('copyNote');
+function buildMessage(){
+  var ui=UI[currentLang];
+  var svc=svcSelect.options[svcSelect.selectedIndex].textContent.trim();
+  var lines=[ui.msgHello+svc+'.'];
+  var p=probText.value.trim();
+  if(p){lines.push(ui.msgProblem+p);}
+  var n=nameText.value.trim();
+  if(n){lines.push(ui.msgName+n);}
+  lines.push(ui.msgThanks);
+  return lines.join('\n');
+}
+document.getElementById('makeMsg').addEventListener('click',function(){
+  msgOut.textContent=buildMessage();
+  msgOut.classList.add('show');
+  copyNote.textContent='';
+});
+document.getElementById('copyMsg').addEventListener('click',function(){
+  var msg=buildMessage();
+  msgOut.textContent=msg;
+  msgOut.classList.add('show');
+  function done(){copyNote.textContent=UI[currentLang].copied;}
+  function fallback(){
+    var ta=document.createElement('textarea');
+    ta.value=msg;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');done();}
+    catch(e){copyNote.textContent=UI[currentLang].copyManual;}
+    document.body.removeChild(ta);
+  }
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(msg).then(done,fallback);
+  }else{fallback();}
+});
+/* service buttons preselect + scroll to contact */
+document.querySelectorAll('[data-service]').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    svcSelect.value=btn.getAttribute('data-service');
+    document.getElementById('contact').scrollIntoView({behavior:'smooth'});
+    setTimeout(function(){probText.focus({preventScroll:true});},650);
+  });
+});
+/* ---------- rotating network world (canvas globe + data packets) ---------- */
+(function(){
+  var wrap=document.getElementById('netWorld'),canvas=document.getElementById('netCanvas');
+  if(!wrap||!canvas||!canvas.getContext)return;
+  var ctx=canvas.getContext('2d');
+  var reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
+  var mobile=window.innerWidth<=680;
+  var N=mobile?96:150;
+  /* nodes spread evenly over a sphere (Fibonacci lattice) */
+  var nodes=[],golden=Math.PI*(3-Math.sqrt(5));
+  for(var i=0;i<N;i++){
+    var y=1-(i/(N-1))*2,r=Math.sqrt(Math.max(0,1-y*y)),t=golden*i;
+    nodes.push({x:Math.cos(t)*r,y:y,z:Math.sin(t)*r,hub:(i%17===0)});
+  }
+  /* links between near neighbours, shortest first, capped for performance */
+  var pairs=[];
+  for(var a=0;a<N;a++)for(var b=a+1;b<N;b++){
+    var dx=nodes[a].x-nodes[b].x,dy=nodes[a].y-nodes[b].y,dz=nodes[a].z-nodes[b].z;
+    var d=Math.sqrt(dx*dx+dy*dy+dz*dz);
+    if(d<0.58)pairs.push({a:a,b:b,d:d});
+  }
+  pairs.sort(function(p,q){return p.d-q.d;});
+  var links=pairs.slice(0,mobile?230:330);
+  var packets=[];
+  function spawnPacket(p){
+    p.link=links[Math.floor(Math.random()*links.length)];
+    p.t=Math.random()*0.4;p.speed=0.35+Math.random()*0.55;
+    return p;
+  }
+  for(var k=0;k<(mobile?8:13);k++){var pk=spawnPacket({});pk.t=Math.random();packets.push(pk);}
+  /* navy + cyan palette colours */
+  function parseColor(v){
+    v=(v||'').trim();
+    if(v.charAt(0)==='#'){
+      if(v.length===4)v='#'+v[1]+v[1]+v[2]+v[2]+v[3]+v[3];
+      return [parseInt(v.substr(1,2),16),parseInt(v.substr(3,2),16),parseInt(v.substr(5,2),16)];
+    }
+    var m=v.match(/[\d.]+/g);
+    return m?[+m[0],+m[1],+m[2]]:[34,211,238];
+  }
+  var col={};
+  function refreshColors(){
+    var cs=getComputedStyle(document.documentElement);
+    col.accent=parseColor(cs.getPropertyValue('--accent'));
+    col.accent2=parseColor(cs.getPropertyValue('--accent2'));
+    col.ink=parseColor(cs.getPropertyValue('--ink'));
+    col.bg=parseColor(cs.getPropertyValue('--bg'));
+    var lum=(col.bg[0]*299+col.bg[1]*587+col.bg[2]*114)/1000;
+    col.boost=lum>140?1.9:1;
+  }
+  function rgba(c,alpha){return 'rgba('+c[0]+','+c[1]+','+c[2]+','+Math.min(1,alpha)+')';}
+  refreshColors();
+  var W=0,H=0,dpr=1;
+  function resize(){
+    var size=wrap.clientWidth||300;
+    dpr=Math.min(window.devicePixelRatio||1,2);
+    W=size;H=size;
+    canvas.width=Math.round(size*dpr);
+    canvas.height=Math.round(size*dpr);
+    if(!running)draw(0);
+  }
+  var rotY=0.7,tilt=0.42,ringA=0,lastTs=0,running=false,rafId=0,visible=true;
+  var proj=new Array(N);
+  function project(){
+    var cx=W/2,cy=H/2,R=Math.min(W,H)*0.40;
+    var cyv=Math.cos(rotY),syv=Math.sin(rotY),cxt=Math.cos(tilt),sxt=Math.sin(tilt);
+    for(var i=0;i<N;i++){
+      var n=nodes[i];
+      var x=n.x*cyv+n.z*syv, z=-n.x*syv+n.z*cyv, y=n.y;
+      var y2=y*cxt-z*sxt, z2=y*sxt+z*cxt;
+      proj[i]={x:cx+x*R,y:cy-y2*R,z:z2};
+    }
+    return {cx:cx,cy:cy,R:R};
+  }
+  function drawRing(g,tiltAngle,radiusScale,phase,alpha){
+    ctx.save();
+    ctx.beginPath();
+    ctx.ellipse(g.cx,g.cy,g.R*radiusScale,g.R*radiusScale*0.34,tiltAngle,0,Math.PI*2);
+    ctx.strokeStyle=rgba(col.accent2,alpha*col.boost);
+    ctx.lineWidth=1.1;
+    ctx.setLineDash([3,7]);
+    ctx.lineDashOffset=-phase*26;
+    ctx.stroke();
+    ctx.setLineDash([]);
+    /* satellite dot travelling the ring */
+    var a=phase*0.9+tiltAngle*2;
+    var ex=Math.cos(a)*g.R*radiusScale,ey=Math.sin(a)*g.R*radiusScale*0.34;
+    var ca=Math.cos(tiltAngle),sa=Math.sin(tiltAngle);
+    var sx=g.cx+ex*ca-ey*sa,sy=g.cy+ex*sa+ey*ca;
+    ctx.beginPath();ctx.arc(sx,sy,3,0,Math.PI*2);
+    ctx.fillStyle=rgba(col.accent,0.95);ctx.fill();
+    ctx.beginPath();ctx.arc(sx,sy,7.5,0,Math.PI*2);
+    ctx.fillStyle=rgba(col.accent,0.18*col.boost);ctx.fill();
+    ctx.restore();
+  }
+  function draw(dt){
+    if(!W)return;
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+    ctx.clearRect(0,0,W,H);
+    var g=project();
+    /* soft glow + sphere body */
+    var glow=ctx.createRadialGradient(g.cx,g.cy,g.R*0.2,g.cx,g.cy,g.R*1.45);
+    glow.addColorStop(0,rgba(col.accent,0.16*col.boost));
+    glow.addColorStop(1,rgba(col.accent,0));
+    ctx.fillStyle=glow;
+    ctx.fillRect(0,0,W,H);
+    var body=ctx.createRadialGradient(g.cx-g.R*0.35,g.cy-g.R*0.4,g.R*0.1,g.cx,g.cy,g.R);
+    body.addColorStop(0,rgba(col.accent2,0.14*col.boost));
+    body.addColorStop(1,rgba(col.accent2,0.03*col.boost));
+    ctx.beginPath();ctx.arc(g.cx,g.cy,g.R,0,Math.PI*2);
+    ctx.fillStyle=body;ctx.fill();
+    ctx.strokeStyle=rgba(col.accent,0.35*col.boost);ctx.lineWidth=1;ctx.stroke();
+    drawRing(g,-0.42,1.18,ringA,0.5);
+    drawRing(g,0.55,1.10,-ringA*0.7,0.32);
+    /* links, dimmer at the back of the sphere */
+    ctx.lineWidth=1;
+    for(var i=0;i<links.length;i++){
+      var p=proj[links[i].a],q=proj[links[i].b];
+      var depth=(p.z+q.z)/2; /* -1 back … 1 front */
+      var alpha=(0.05+0.30*((depth+1)/2))*col.boost;
+      ctx.strokeStyle=rgba(depth>0.25?col.accent:col.accent2,alpha);
+      ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.stroke();
+    }
+    /* data packets travelling along links */
+    for(var j=0;j<packets.length;j++){
+      var pk=packets[j];
+      if(dt)pk.t+=dt*pk.speed;
+      if(pk.t>=1)spawnPacket(pk);
+      var pa=proj[pk.link.a],pb=proj[pk.link.b];
+      var px=pa.x+(pb.x-pa.x)*pk.t,py=pa.y+(pb.y-pa.y)*pk.t;
+      var pz=pa.z+(pb.z-pa.z)*pk.t;
+      var pa2=0.35+0.65*((pz+1)/2);
+      ctx.beginPath();ctx.arc(px,py,5.5,0,Math.PI*2);
+      ctx.fillStyle=rgba(col.accent,0.20*pa2*col.boost);ctx.fill();
+      ctx.beginPath();ctx.arc(px,py,2.2,0,Math.PI*2);
+      ctx.fillStyle=rgba(col.ink,pa2);ctx.fill();
+    }
+    /* nodes, back to front */
+    var order=proj.map(function(p,i){return i;}).sort(function(m,n){return proj[m].z-proj[n].z;});
+    for(var o=0;o<order.length;o++){
+      var idx=order[o],pt=proj[idx],front=(pt.z+1)/2;
+      var rad=(nodes[idx].hub?3.1:1.7)*(0.65+0.55*front);
+      if(nodes[idx].hub){
+        ctx.beginPath();ctx.arc(pt.x,pt.y,rad*2.6,0,Math.PI*2);
+        ctx.fillStyle=rgba(col.accent,0.16*front*col.boost);ctx.fill();
+      }
+      ctx.beginPath();ctx.arc(pt.x,pt.y,rad,0,Math.PI*2);
+      ctx.fillStyle=rgba(nodes[idx].hub?col.accent:col.ink,(0.25+0.75*front));
+      ctx.fill();
+    }
+  }
+  function frame(ts){
+    if(!running)return;
+    var dt=lastTs?Math.min((ts-lastTs)/1000,0.05):0.016;
+    lastTs=ts;
+    rotY+=dt*0.14;      /* slow, continuous rotation */
+    ringA+=dt*0.35;
+    draw(dt);
+    rafId=requestAnimationFrame(frame);
+  }
+  function start(){
+    if(running||reduceMotion.matches||!visible||document.hidden)return;
+    running=true;lastTs=0;
+    rafId=requestAnimationFrame(frame);
+  }
+  function stop(){
+    running=false;
+    if(rafId)cancelAnimationFrame(rafId);
+    rafId=0;
+  }
+  if('ResizeObserver' in window){new ResizeObserver(resize).observe(wrap);}
+  window.addEventListener('resize',resize);
+  resize();
+  if(reduceMotion.matches){draw(0);}else{start();}
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(entries){
+      visible=entries[0].isIntersecting;
+      if(visible){start();}else{stop();}
+    },{threshold:0.05}).observe(wrap);
+  }
+  document.addEventListener('visibilitychange',function(){
+    if(document.hidden){stop();}else{start();}
+  });
+  if(reduceMotion.addEventListener){
+    reduceMotion.addEventListener('change',function(){
+      if(reduceMotion.matches){stop();draw(0);}else{start();}
+    });
+  }
+})();
+</script>
+</body>
+</html>
