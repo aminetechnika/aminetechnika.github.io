@@ -2,42 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://aminetechnika.github.io/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://aminetechnika.github.io/guides/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://aminetechnika.github.io/guides/printer-not-printing.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://aminetechnika.github.io/guides/wifi-slow.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://aminetechnika.github.io/guides/pc-slow.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://aminetechnika.github.io/guides/share-printer-network.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://aminetechnika.github.io/guides/windows-update-error.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://aminetechnika.github.io/guides/ktech-pc-guide.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://aminetechnika.github.io/guides/blue-screen.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://aminetechnika.github.io/guides/usb-not-recognized.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://aminetechnika.github.io/guides/outlook-email-problems.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://aminetechnika.github.io/guides/speed-up-internet-router.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://aminetechnika.github.io/about.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://aminetechnika.github.io/privacy.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.5</priority>
   </url>
 </urlset>
