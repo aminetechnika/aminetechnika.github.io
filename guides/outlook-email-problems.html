@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مشاكل البريد الإلكتروني في Outlook وحلولها: إرسال واستقبال وكلمة سر | AMINE TECHNIKA</title>
+<meta name="description" content="Outlook لا يرسل أو لا يستقبل أو يطلب كلمة السر باستمرار؟ شرح عملي: إعدادات الخوادم، ملف البيانات، الوضع الآمن، الأرشفة وحل تعليق علبة الصادر.">
+<link rel="canonical" href="https://aminetechnika.github.io/guides/outlook-email-problems.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="مشاكل البريد الإلكتروني في Outlook وحلولها: إرسال واستقبال وكلمة سر | AMINE TECHNIKA">
+<meta property="og:description" content="Outlook لا يرسل أو لا يستقبل أو يطلب كلمة السر باستمرار؟ شرح عملي: إعدادات الخوادم، ملف البيانات، الوضع الآمن، الأرشفة وحل تعليق علبة الصادر.">
+<meta property="og:url" content="https://aminetechnika.github.io/guides/outlook-email-problems.html">
+<meta property="og:site_name" content="AMINE TECHNIKA">
+<meta name="theme-color" content="#071426">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-MD8FG3QWSC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-MD8FG3QWSC');
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7838678615522678" crossorigin="anonymous"></script>
+<style>
+:root{--bg:#071426;--bg2:#0b1e38;--card:#0e2547;--line:#1c3d68;--text:#eaf4ff;--muted:#a9c3e2;--cyan:#22d3ee;--cyan2:#38bdf8}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Segoe UI',Tahoma,Arial,sans-serif;background:linear-gradient(180deg,var(--bg),var(--bg2));color:var(--text);line-height:1.95;font-size:18px}
+a{color:var(--cyan);text-decoration:none}
+a:hover{text-decoration:underline}
+header{position:sticky;top:0;background:rgba(7,20,38,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(6px);z-index:10}
+.nav{max-width:980px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 20px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:20px;color:#fff;letter-spacing:.5px}
+.logo span{color:var(--cyan)}
+.nav nav{display:flex;gap:18px;flex-wrap:wrap}
+.nav nav a{color:var(--muted);font-size:16px}
+.nav nav a:hover{color:var(--cyan);text-decoration:none}
+main{max-width:860px;margin:auto;padding:36px 20px 60px}
+.breadcrumb{color:var(--muted);font-size:15px;margin-bottom:14px}
+h1{font-size:34px;line-height:1.5;margin:0 0 14px;color:#fff}
+h2{font-size:25px;color:var(--cyan);margin:38px 0 10px;border-bottom:1px solid var(--line);padding-bottom:6px}
+h3{font-size:20px;color:#fff;margin:24px 0 6px}
+p{margin:10px 0;color:#dcebfb}
+ul,ol{padding-right:24px;margin:10px 0}
+li{margin:7px 0;color:#dcebfb}
+.lead{font-size:20px;color:var(--muted)}
+.tip{background:var(--card);border:1px solid var(--line);border-right:4px solid var(--cyan);border-radius:12px;padding:14px 18px;margin:20px 0}
+.warn{border-right-color:#fbbf24}
+code{background:#06101f;border:1px solid var(--line);border-radius:6px;padding:1px 7px;direction:ltr;display:inline-block;font-size:15px;color:#7dd3fc}
+.btn{display:inline-block;background:linear-gradient(90deg,var(--cyan),var(--cyan2));color:#04263b;font-weight:800;border-radius:12px;padding:12px 26px;margin:16px 0}
+.btn:hover{text-decoration:none;opacity:.92}
+.faq{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 20px;margin:20px 0}
+figure{margin:24px 0;background:#0b1e38;border:1px solid #1c3d68;border-radius:16px;padding:14px}
+figcaption{text-align:center;color:#a9c3e2;font-size:15px;margin-top:10px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin:28px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;transition:.2s}
+.card:hover{border-color:var(--cyan);transform:translateY(-3px)}
+.card h2{border:none;margin:0 0 8px;font-size:21px;padding:0}
+.card h2 a{color:#fff}
+.card p{color:var(--muted);font-size:16px}
+.card .more{font-weight:700}
+footer{border-top:1px solid var(--line);background:#050f1f;padding:30px 20px;text-align:center;color:var(--muted)}
+footer .links{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;margin-bottom:10px}
+@media(max-width:640px){h1{font-size:27px}body{font-size:17px}main{padding:26px 16px 48px}}
+</style>
+<script type="application/ld+json">
+[{"@context": "https://schema.org", "@type": "Article", "headline": "مشاكل البريد الإلكتروني في Outlook وحلولها: إرسال واستقبال وكلمة سر", "description": "Outlook لا يرسل أو لا يستقبل أو يطلب كلمة السر باستمرار؟ شرح عملي: إعدادات الخوادم، ملف البيانات، الوضع الآمن، الأرشفة وحل تعليق علبة الصادر.", "inLanguage": "ar", "url": "https://aminetechnika.github.io/guides/outlook-email-problems.html", "author": {"@type": "Person", "name": "Amine"}, "publisher": {"@type": "Organization", "name": "AMINE TECHNIKA"}, "datePublished": "2026-12-29", "dateModified": "2026-12-29"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "هل حذف الحساب من Outlook يحذف رسائلي؟", "acceptedAnswer": {"@type": "Answer", "text": "في IMAP الرسائل على الخادم وتبقى، أما في POP فقد تكون على جهازك فقط. انسخ ملف البيانات احتياطيًا قبل أي حذف."}}, {"@type": "Question", "name": "الويب ميل يعمل وOutlook لا يعمل، أين المشكل؟", "acceptedAnswer": {"@type": "Answer", "text": "في إعدادات Outlook أو ملف بياناته على جهازك: كلمة سر التطبيقات، خوادم الإرسال والاستقبال، أو إضافة معطوبة. ابدأ من هذه الأبواب."}}, {"@type": "Question", "name": "لماذا تصل رسائلي إلى البريد المزعج عند الآخرين؟", "acceptedAnswer": {"@type": "Answer", "text": "أسبابها خارج Outlook غالبًا: سمعة النطاق وإعدادات SPF وDKIM عند مزود البريد. اطلب من مزودك ضبطها، وتجنب الروابط المختصرة والمرفقات الغريبة."}}]}]
+</script>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class="logo" href="https://aminetechnika.github.io/">AMINE <span>TECHNIKA</span></a>
+    <nav>
+      <a href="https://aminetechnika.github.io/">الرئيسية</a>
+      <a href="https://aminetechnika.github.io/guides/">الشروحات</a>
+      <a href="https://aminetechnika.github.io/about.html">من نحن</a>
+      <a href="https://www.instagram.com/aminetechnika/" target="_blank" rel="noopener">إنستغرام</a>
+      <a href="https://www.youtube.com/@kramotech-tutorials" target="_blank" rel="noopener">يوتيوب</a>
+    </nav>
+  </div>
+</header>
+<main>
+<p class="breadcrumb"><a href="https://aminetechnika.github.io/">الرئيسية</a> ← <a href="https://aminetechnika.github.io/guides/">الشروحات</a> ← مشاكل البريد الإلكتروني في Outlook وحلولها</p>
+<h1>مشاكل البريد الإلكتروني في Outlook وحلولها: إرسال واستقبال وكلمة سر</h1>
+<p class="lead">البريد الإلكتروني عصب العمل في الشركات والمحلات، وحين يتعطل Outlook تتوقف الفواتير والطلبات والمراسلات. هذا الشرح يجمع أشهر مشاكله: لا إرسال، لا استقبال، طلب كلمة السر المتكرر، التعليق والبطء، مع حلول مرتبة من الميدان.</p>
+<figure>
+<svg viewBox="0 0 640 300" role="img" aria-label="رسم توضيحي: ظرف بريد إلكتروني بجانب رمز البريد وعلامة تنبيه" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block">
+<rect width="640" height="300" rx="18" fill="#0b1e38"/>
+<rect x="110" y="70" width="300" height="170" rx="14" fill="#0e2547" stroke="#38bdf8" stroke-width="3"/>
+<path d="M110 90 L260 185 L410 90" stroke="#22d3ee" stroke-width="5" fill="none"/>
+<text x="260" y="275" font-size="19" fill="#a9c3e2" text-anchor="middle" font-family="Segoe UI,Tahoma,Arial,sans-serif">Outlook</text>
+<circle cx="500" cy="95" r="42" fill="#0e2547" stroke="#22d3ee" stroke-width="3"/>
+<text x="500" y="108" font-size="30" fill="#22d3ee" text-anchor="middle" font-weight="800" font-family="Segoe UI,Tahoma,Arial,sans-serif">@</text>
+<path d="M410 120 C450 105 455 100 458 98" stroke="#38bdf8" stroke-width="4" stroke-dasharray="8 7" fill="none"/>
+<circle cx="500" cy="205" r="30" fill="#fbbf24"/>
+<text x="500" y="217" font-size="32" fill="#071426" text-anchor="middle" font-weight="800" font-family="Segoe UI,Tahoma,Arial,sans-serif">!</text>
+</svg>
+<figcaption>أغلب مشاكل Outlook من أربعة أبواب: كلمة السر، إعدادات الخادم، ملف البيانات، والإضافات.</figcaption>
+</figure>
+<p>قبل أي إصلاح، حدّد نوع مشكلك بدقة: هل تستقبل ولا ترسل؟ ترسل ولا تستقبل؟ يطلب كلمة السر كل دقيقة؟ يعلّق عند الفتح؟ كل عرض له متهمون مختلفون، والخلط بينها يضيّع الوقت. وجرّب دائمًا الدخول إلى بريدك من المتصفح (ويب ميل)؛ فإن عمل هناك، فحسابك وخادمك سليمان والمشكل في إعداد Outlook على جهازك، وإن لم يعمل حتى في المتصفح فالمشكل في الحساب أو كلمة السر أو الخادم نفسه.</p>
+<p>تنبيه مهم قبل البدء: لا تحذف الحساب من Outlook ولا ملف بياناته قبل أن تعرف أين رسائلك. في حسابات POP القديمة قد تكون الرسائل موجودة على جهازك فقط، وحذف الملف يعني حذف سنوات من المراسلات. انسخ ملف البيانات احتياطيًا أولًا متى شككت.</p>
+<h2>يطلب كلمة السر باستمرار</h2>
+<p>هذه أشهر مشكلة وأسبابها متعددة. أولًا تأكد أن كلمة السر صحيحة بتجربتها في الويب ميل؛ إن رُفضت هناك فغيّرها من مزود الخدمة أولًا. ثانيًا، كثير من المزودين اليوم يفرضون «كلمة سر خاصة بالتطبيقات» أو تسجيل دخول حديثًا آمنًا، فلا تقبل كلمة سر الحساب العادية داخل Outlook؛ عندها أنشئ كلمة سر تطبيق من إعدادات أمان حسابك واستعملها في Outlook.</p>
+<p>إذا كانت كلمة السر صحيحة وبقي الطلب يتكرر، فاحذف بيانات الاعتماد المحفوظة القديمة من «مدير بيانات الاعتماد» في ويندوز ثم أعد إدخالها مرة واحدة صحيحة، وتأكد أن ساعة الحاسوب وتاريخه مضبوطان، لأن اختلاف الوقت يكسر التحقق الآمن مع الخوادم.</p>
+<h2>لا يرسل: رسائل عالقة في علبة الصادر</h2>
+<p>رسالة واحدة كبيرة أو تالفة تعلّق كل ما بعدها. افتح «علبة الصادر»، احذف الرسالة العالقة أو انقلها إلى المسودات، ثم أعد الإرسال. راجع أيضًا حجم المرفقات؛ كثير من الخوادم ترفض ما فوق حد معين، فاضغط الملفات الكبيرة أو أرسلها برابط مشاركة.</p>
+<p>إذا فشل كل إرسال، فراجع إعدادات خادم الإرسال SMTP: الاسم الصحيح، المنفذ، والتشفير، وأن خيار «خادم الإرسال يتطلب مصادقة» مفعّل بنفس بيانات الحساب. إعداد واحد خاطئ هنا يكفي لتعطيل الإرسال مع بقاء الاستقبال سليمًا، وهو ما يربك كثيرين.</p>
+<h2>لا يستقبل رسائل جديدة</h2>
+<p>ابدأ بالأساسيات: اتصال الإنترنت يعمل؟ اضغط «إرسال/تلقي» يدويًا واقرأ رسالة الخطأ كاملة لا عنوانها فقط؛ رقم الخطأ ونصه يدلان على الباب الصحيح. راجع مجلد البريد المزعج وقواعد الفرز التي قد تنقل الرسائل تلقائيًا إلى مجلدات منسية، وتأكد أن صندوق البريد لم يمتلئ عند المزود، فالصندوق الممتلئ يرفض الجديد بصمت أحيانًا.</p>
+<p>في حسابات POP راجع إعداد «ترك نسخة على الخادم» حتى لا تختفي الرسائل من أجهزتك الأخرى. وفي حسابات IMAP، اختفاء مجلدات كاملة غالبًا من اشتراك المجلدات أو مزامنة ناقصة، ويُحل بإعادة الاشتراك في المجلدات من إعدادات الحساب.</p>
+<h2>Outlook بطيء أو يعلّق عند الفتح</h2>
+<p>ملف بيانات ضخم بسنوات من الرسائل والمرفقات يجعل Outlook ثقيلًا. أرشف الرسائل القديمة في ملف أرشيف منفصل، وفرّغ «العناصر المحذوفة»، وقلّل حجم الملف الرئيسي. جرّب أيضًا تشغيل Outlook في الوضع الآمن بكتابة <code>outlook.exe /safe</code> في نافذة التشغيل؛ فإن عمل سريعًا هناك، فإضافة من الإضافات هي المتهمة، عطّلها واحدة واحدة من خيارات Outlook حتى تجد الجانية، وغالبًا تكون إضافة حماية أو PDF قديمة.</p>
+<p>إذا كان ملف البيانات نفسه تالفًا، فأداة الإصلاح المدمجة ScanPST المرفقة مع أوفيس تفحصه وتصلح أخطاءه. شغّلها بعد إغلاق Outlook وأخذ نسخة احتياطية من الملف، وكرر الفحص حتى تبلغ أن الأخطاء انتهت.</p>
+<h2>متى تنشئ ملف تعريف جديدًا؟</h2>
+<p>إذا تراكمت المشاكل وبقيت الإعدادات مضطربة رغم كل ما سبق، فإنشاء «ملف تعريف» جديد في Outlook وإضافة الحساب إليه من الصفر يعطيك بداية نظيفة دون حذف القديم. جرّب الجديد أيامًا، وإن استقر انقل ما تحتاجه من القديم بهدوء. هذا الحل أأمن من حذف الحساب وإعادة إضافته عشوائيًا، ويحفظ لك طريق الرجوع.</p>
+<h2>عادة تحمي بريدك كل يوم</h2><p>فعّل التحقق بخطوتين على حساب بريدك، فهو أهم من أي إعداد داخل Outlook نفسه؛ حساب مخترق يعني رسائل مزورة باسمك وفواتير محوّلة إلى حسابات الغرباء، وهي حيلة رأيتها تضرب محلات وشركات صغيرة. واحذر رسائل «حسابك سيُغلق، سجّل دخولك هنا»؛ المزودون الحقيقيون لا يطلبون كلمة سرك برابط في رسالة. ادخل دائمًا من الموقع الرسمي بنفسك، وعلّم فريقك هذه القاعدة، فهي تحمي العمل كله لا البريد فقط.</p><h2>أسئلة شائعة</h2><div class="faq">
+<h3>هل حذف الحساب من Outlook يحذف رسائلي؟</h3><p>في IMAP الرسائل على الخادم وتبقى، أما في POP فقد تكون على جهازك فقط. انسخ ملف البيانات احتياطيًا قبل أي حذف.</p>
+<h3>الويب ميل يعمل وOutlook لا يعمل، أين المشكل؟</h3><p>في إعدادات Outlook أو ملف بياناته على جهازك: كلمة سر التطبيقات، خوادم الإرسال والاستقبال، أو إضافة معطوبة. ابدأ من هذه الأبواب.</p>
+<h3>لماذا تصل رسائلي إلى البريد المزعج عند الآخرين؟</h3><p>أسبابها خارج Outlook غالبًا: سمعة النطاق وإعدادات SPF وDKIM عند مزود البريد. اطلب من مزودك ضبطها، وتجنب الروابط المختصرة والمرفقات الغريبة.</p>
+</div><h2>شروحات ذات صلة</h2><ul>
+<li><a href="https://aminetechnika.github.io/guides/wifi-slow.html">الواي فاي بطيء؟ أسباب وحلول عملية</a></li>
+<li><a href="https://aminetechnika.github.io/guides/speed-up-internet-router.html">إعدادات الراوتر لتسريع الإنترنت وحماية الواي فاي</a></li>
+<li><a href="https://aminetechnika.github.io/guides/pc-slow.html">الحاسوب بطيء: تسريع ويندوز بدون برامج</a></li>
+</ul><h2>الخلاصة</h2><p>شخّص قبل أن تصلح: جرّب الويب ميل، اقرأ رسالة الخطأ كاملة، راجع كلمة سر التطبيقات وخوادم الإرسال، نظّف علبة الصادر وملف البيانات، وعطّل الإضافات المريبة. بهذه الخطوات يعود Outlook للعمل في أغلب الحالات دون فقدان رسالة واحدة.</p>
+<div class="tip"><p>عندك سؤال أو مشكل ما تحلش؟ راسلني على <a href="mailto:informtiquetechnologie@gmail.com">informtiquetechnologie@gmail.com</a> أو تابعني على إنستغرام ويوتيوب لمزيد من الحلول من الميدان.</p></div>
+</main>
+<footer>
+  <div class="links">
+    <a href="https://aminetechnika.github.io/">الموقع الرئيسي</a>
+    <a href="https://aminetechnika.github.io/guides/">كل الشروحات</a>
+    <a href="https://aminetechnika.github.io/about.html">من نحن</a>
+    <a href="https://aminetechnika.github.io/privacy.html">سياسة الخصوصية</a>
+    <a href="mailto:informtiquetechnologie@gmail.com">informtiquetechnologie@gmail.com</a>
+    <a href="https://www.instagram.com/aminetechnika/" target="_blank" rel="noopener">إنستغرام @aminetechnika</a>
+    <a href="https://www.youtube.com/@kramotech-tutorials" target="_blank" rel="noopener">قناة يوتيوب</a>
+  </div>
+  <p>AMINE TECHNIKA — تقنية مبسطة بالدارجة والعربية: صيانة، شبكات، طابعات ودعم تقني.</p>
+  <p>السيستم طاح؟ أنا أمين، كنصلحو.</p>
+</footer>
+</body>
+</html>
